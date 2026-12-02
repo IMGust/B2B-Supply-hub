@@ -1,9 +1,11 @@
+using B2B_Supply_Web.Filters;
 using B2B_Supply_Web.Models;
 using B2B_Supply_Web.Services;
 using Microsoft.AspNetCore.Mvc;
 
 namespace B2B_Supply_Web.Controllers;
 
+[RoleAuthorize("Aprovador", "Fornecedor", "Administrador")]
 public class FinanceiroController : Controller
 {
     private readonly B2BApiClient _api;

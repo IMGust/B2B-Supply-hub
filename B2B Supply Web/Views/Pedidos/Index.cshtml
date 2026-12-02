@@ -1,6 +1,10 @@
 @model List<B2B_Supply_Web.Models.PedidoResumoVm>
+@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
 @{
     ViewData["Title"] = "Pedidos de Compra";
+    var userRole = HttpContextAccessor.HttpContext?.Session.GetString("UserRole") ?? "";
+    var podeEmitir = userRole is "Comprador" or "Administrador";
 }
 
 <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
@@ -8,7 +12,10 @@
         <h1 class="h4 mb-0">Pedidos de Compra</h1>
         <small class="text-muted">Emissão, submissão e aprovação única com geração de compromisso financeiro.</small>
     </div>
-    <a asp-action="Create" class="btn btn-primary">+ Emitir Novo Pedido</a>
+    @if (podeEmitir)
+    {
+        <a asp-action="Create" class="btn btn-primary">+ Emitir Novo Pedido</a>
+    }
 </div>
 
 @if (!Model.Any())

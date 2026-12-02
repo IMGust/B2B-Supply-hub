@@ -24,7 +24,7 @@ public class PedidosController : ControllerBase
     [HttpGet]
     public async Task<IActionResult> Listar()
     {
-        var pedidos = await _db.Pedidos
+        var query = _db.Pedidos
             .Include(p => p.Fornecedor)
             .Include(p => p.Comprador)
             .Include(p => p.CondicaoPagamento)
@@ -33,6 +33,12 @@ public class PedidosController : ControllerBase
             .Include(p => p.Aprovacao)
                 .ThenInclude(a => a!.Aprovador)
             .Include(p => p.CompromissoFinanceiro)
+            .AsQueryable();
+
+        if (User.IsInRole("Fornecedor") && Guid.TryParse(User.FindFirstValue("FornecedorId"), out var fnId))
+            query = query.Where(p => p.FornecedorId == fnId);
+
+        var pedidos = await query
             .OrderByDescending(p => p.CriadoEm)
             .Select(p => new
             {
@@ -78,6 +84,13 @@ public class PedidosController : ControllerBase
 
         if (p is null)
             return NotFound(new { mensagem = "Pedido não encontrado." });
+
+        if (User.IsInRole("Fornecedor") &&
+            Guid.TryParse(User.FindFirstValue("FornecedorId"), out var fnId) &&
+            p.FornecedorId != fnId)
+        {
+            return Forbid();
+        }
 
         return Ok(new
         {

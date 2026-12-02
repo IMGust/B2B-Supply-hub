@@ -25,7 +25,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Auditoria.LogIntegracaoExterna", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<string>("ChaveConsulta")
@@ -63,7 +62,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Catalogo.CategoriaItem", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<bool>("Ativa")
@@ -90,7 +88,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Catalogo.ItemCatalogo", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<bool>("Ativo")
@@ -152,7 +149,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Catalogo.TagItem", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<string>("Nome")
@@ -171,7 +167,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Financeiro.CompromissoFinanceiro", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<Guid>("FornecedorId")
@@ -203,7 +198,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Financeiro.ParcelaFinanceira", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<Guid>("CompromissoFinanceiroId")
@@ -232,7 +226,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Fornecedores.DocumentoQualificacao", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<Guid>("FichaQualificacaoId")
@@ -261,7 +254,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Fornecedores.FichaQualificacao", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<DateTime>("DataAvaliacao")
@@ -288,7 +280,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Fornecedores.Fornecedor", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<string>("Cnpj")
@@ -331,7 +322,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Localizacao.Endereco", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<string>("Bairro")
@@ -371,7 +361,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Localizacao.Municipio", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<string>("CodigoIbge")
@@ -400,7 +389,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Pedidos.AprovacaoPedido", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<bool>("Aprovado")
@@ -432,7 +420,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Pedidos.CondicaoPagamento", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<string>("Descricao")
@@ -454,7 +441,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Pedidos.HistoricoStatusPedido", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<string>("Observacao")
@@ -483,7 +469,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Pedidos.ItemPedido", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<Guid>("ItemCatalogoId")
@@ -516,7 +501,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Pedidos.Pedido", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<Guid>("CompradorId")
@@ -560,7 +544,6 @@ namespace B2B_Supply_API.Migrations
             modelBuilder.Entity("B2B_Supply_API.Models.Usuarios.Usuario", b =>
                 {
                     b.Property<Guid>("Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("uniqueidentifier");
 
                     b.Property<bool>("Ativo")
@@ -578,6 +561,11 @@ namespace B2B_Supply_API.Migrations
                         .IsRequired()
                         .HasMaxLength(150)
                         .HasColumnType("nvarchar(150)");
+
+                    b.Property<string>("SenhaHash")
+                        .IsRequired()
+                        .HasMaxLength(500)
+                        .HasColumnType("nvarchar(500)");
 
                     b.HasKey("Id");
 

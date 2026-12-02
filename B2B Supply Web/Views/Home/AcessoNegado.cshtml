@@ -1,0 +1,16 @@
+@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+@{
+    ViewData["Title"] = "Acesso Negado";
+    var role = HttpContextAccessor.HttpContext?.Session.GetString("UserRole") ?? "Visitante";
+}
+
+<div class="card shadow-sm border-danger">
+    <div class="card-body text-center py-5">
+        <h1 class="h3 text-danger mb-2">Acesso Negado (403)</h1>
+        <p class="text-muted mb-4">
+            O seu perfil atual (<strong>@role</strong>) não possui responsabilidade para acessar esta seção.
+        </p>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-primary">Voltar ao Catálogo Público</a>
+    </div>
+</div>

@@ -3,7 +3,8 @@ using System.ComponentModel.DataAnnotations;
 namespace B2B_Supply_API.DTOs;
 
 public record LoginRequestDto(
-    [Required, EmailAddress] string Email);
+    [Required, EmailAddress] string Email,
+    [Required] string Senha);
 
 public record LoginResponseDto(
     Guid UsuarioId,
@@ -11,6 +12,7 @@ public record LoginResponseDto(
     string Email,
     string Perfil,
     decimal? LimiteAlcada,
+    Guid? FornecedorId,
     string Token,
     DateTime ExpiraEm);
 

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("B2B Supply Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d8b0e5833b37490bfbf47a562b61f74a8f23259f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a64cdd4e60c3d2425845b5801e8b47f05e28350f")]
 [assembly: System.Reflection.AssemblyProductAttribute("B2B Supply Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("B2B Supply Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

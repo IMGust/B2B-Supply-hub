@@ -4,7 +4,7 @@
     ViewData["Title"] = "Emitir Pedido";
     var fornecedores = ViewBag.Fornecedores as List<FornecedorDetalheVm> ?? new();
     var condicoes = ViewBag.Condicoes as List<CondicaoPagamentoVm> ?? new();
-    var itens = ViewBag.ItensCatalogo as List<CatalogoPublicoItemVm> ?? new();
+    var itens = ViewBag.ItensCatalogo as List<ItemCatalogoAdminVm> ?? new();
 }
 
 <div class="d-flex justify-content-between align-items-center mb-3">
@@ -17,7 +17,7 @@
         <form asp-action="Create" method="post" class="row g-3">
             <div class="col-md-6">
                 <label asp-for="FornecedorId" class="form-label">Fornecedor (regra exige Qualificado)</label>
-                <select asp-for="FornecedorId" class="form-select" required>
+                <select asp-for="FornecedorId" id="FornecedorId" class="form-select" required>
                     @foreach (var f in fornecedores)
                     {
                         <option value="@f.Id">@f.RazaoSocial [@f.StatusQualificacao]</option>
@@ -36,13 +36,18 @@
             </div>
 
             <div class="col-md-8">
-                <label asp-for="ItemCatalogoId" class="form-label">Item do Catálogo</label>
-                <select asp-for="ItemCatalogoId" class="form-select" required>
+                <label asp-for="ItemCatalogoId" class="form-label">Produto do Fornecedor Selecionado</label>
+                <select asp-for="ItemCatalogoId" id="ItemCatalogoId" class="form-select" required>
                     @foreach (var item in itens)
                     {
-                        <option value="@item.Id">@item.Sku — @item.Nome (R$ @item.PrecoUnitario.ToString("N2") / @item.UnidadeMedida)</option>
+                        <option value="@item.Id" data-fornecedor="@item.FornecedorId">
+                            @item.Sku — @item.Nome (R$ @item.PrecoUnitario.ToString("N2") / @item.UnidadeMedida)
+                        </option>
                     }
                 </select>
+                <div id="semProdutosMsg" class="form-text text-danger d-none">
+                    Este fornecedor não possui produtos ativos cadastrados. Cadastre um produto na aba "Produtos" antes de emitir o pedido.
+                </div>
             </div>
 
             <div class="col-md-4">
@@ -51,8 +56,32 @@
             </div>
 
             <div class="col-12 d-flex justify-content-end">
-                <button type="submit" class="btn btn-primary">Emitir Pedido (Rascunho)</button>
+                <button type="submit" id="btnEmitir" class="btn btn-primary">Emitir Pedido (Rascunho)</button>
             </div>
         </form>
     </div>
 </div>
+
+@section Scripts {
+    <script>
+        const selectFornecedor = document.getElementById('FornecedorId');
+        const selectItem = document.getElementById('ItemCatalogoId');
+        const semProdutosMsg = document.getElementById('semProdutosMsg');
+        const btnEmitir = document.getElementById('btnEmitir');
+        const allOptions = Array.from(selectItem.options);
+
+        function filtrarItensPorFornecedor() {
+            const fornecedorId = selectFornecedor.value;
+            selectItem.innerHTML = '';
+            const matching = allOptions.filter(o => o.dataset.fornecedor === fornecedorId);
+            matching.forEach(o => selectItem.appendChild(o));
+
+            const vazio = matching.length === 0;
+            semProdutosMsg.classList.toggle('d-none', !vazio);
+            btnEmitir.disabled = vazio;
+        }
+
+        selectFornecedor.addEventListener('change', filtrarItensPorFornecedor);
+        filtrarItensPorFornecedor();
+    </script>
+}

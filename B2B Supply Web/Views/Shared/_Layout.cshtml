@@ -2,8 +2,14 @@
 @inject IHttpContextAccessor HttpContextAccessor
 @{
     var userName = HttpContextAccessor.HttpContext?.Session.GetString("UserName");
-    var userRole = HttpContextAccessor.HttpContext?.Session.GetString("UserRole");
+    var userRole = HttpContextAccessor.HttpContext?.Session.GetString("UserRole") ?? "";
     var userAlcada = HttpContextAccessor.HttpContext?.Session.GetString("UserAlcada");
+    var isAuth = !string.IsNullOrEmpty(HttpContextAccessor.HttpContext?.Session.GetString("JwtToken"));
+
+    var podeFornecedores = userRole is "Comprador" or "Administrador";
+    var podeCatalogo = userRole is "Fornecedor" or "Comprador" or "Administrador";
+    var podePedidos = userRole is "Comprador" or "Aprovador" or "Fornecedor" or "Administrador";
+    var podeFinanceiro = userRole is "Aprovador" or "Fornecedor" or "Administrador";
 }
 <!DOCTYPE html>
 <html lang="pt-br">
@@ -14,7 +20,7 @@
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
 </head>
-<body class="bg-light">
+<body class="bg-light d-flex flex-column min-vh-100">
     <header>
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm mb-4">
             <div class="container">
@@ -29,21 +35,39 @@
                         <li class="nav-item">
                             <a class="nav-link" asp-controller="Home" asp-action="Index">Catálogo Público</a>
                         </li>
-                        <li class="nav-item">
-                            <a class="nav-link" asp-controller="Fornecedores" asp-action="Index">Fornecedores</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" asp-controller="Pedidos" asp-action="Index">Pedidos</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" asp-controller="Financeiro" asp-action="Index">Financeiro</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" asp-controller="Fornecedores" asp-action="Logs">Logs BrasilAPI</a>
-                        </li>
+                        @if (podeFornecedores)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Fornecedores" asp-action="Index">Fornecedores</a>
+                            </li>
+                        }
+                        @if (podeCatalogo)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Catalogo" asp-action="Index">Produtos</a>
+                            </li>
+                        }
+                        @if (podePedidos)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Pedidos" asp-action="Index">Pedidos</a>
+                            </li>
+                        }
+                        @if (podeFinanceiro)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Financeiro" asp-action="Index">Financeiro</a>
+                            </li>
+                        }
+                        @if (podeFornecedores)
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-controller="Fornecedores" asp-action="Logs">Logs BrasilAPI</a>
+                            </li>
+                        }
                     </ul>
                     <div class="d-flex align-items-center gap-2 text-white">
-                        @if (!string.IsNullOrEmpty(userName))
+                        @if (isAuth && !string.IsNullOrEmpty(userName))
                         {
                             <span class="badge bg-primary">
                                 @userName (@userRole@(!string.IsNullOrEmpty(userAlcada) ? $" | Alçada R$ {userAlcada}" : ""))
@@ -54,7 +78,8 @@
                         }
                         else
                         {
-                            <span class="badge bg-secondary">Visitante (Não autenticado)</span>
+                            <span class="badge bg-secondary">Visitante</span>
+                            <a asp-controller="Home" asp-action="Login" class="btn btn-primary btn-sm">Entrar</a>
                         }
                     </div>
                 </div>
@@ -62,7 +87,7 @@
         </nav>
     </header>
 
-    <div class="container pb-5">
+    <div class="container pb-5 flex-grow-1">
         @if (TempData["Sucesso"] is string sucesso)
         {
             <div class="alert alert-success alert-dismissible fade show" role="alert">
@@ -85,8 +110,8 @@
 
     <footer class="border-top footer text-muted py-3 bg-white mt-auto">
         <div class="container small d-flex flex-wrap justify-content-between">
-            <span>B2B Supply Hub &mdash; Cenário 14 (Tópicos em Programação III)</span>
-            <span>API integrada via HttpClient + SQL Server + BrasilAPI</span>
+            <span>B2B Supply Hub &copy; 2026</span>
+            <span>Gestão de Suprimentos e Fornecedores</span>
         </div>
     </footer>
 

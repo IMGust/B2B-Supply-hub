@@ -1,29 +1,36 @@
 ﻿@model B2B_Supply_Web.Models.HomeIndexVm
+@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
 @{
-    ViewData["Title"] = "Catálogo Público & Acesso";
+    ViewData["Title"] = "Catálogo de Suprimentos";
+    var isAuth = !string.IsNullOrEmpty(HttpContextAccessor.HttpContext?.Session.GetString("JwtToken"));
 }
 
-<div class="card shadow-sm mb-4 border-0">
-    <div class="card-body">
-        <div class="row align-items-center g-3">
-            <div class="col-lg-6">
-                <h1 class="h4 mb-1">Portal B2B Supply Hub</h1>
-                <p class="text-muted mb-0">
-                    Consulte o catálogo público de fornecedores qualificados ou selecione um perfil de demonstração para operar o fluxo completo.
-                </p>
+<div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+    <div>
+        <h1 class="h4 mb-0 fw-semibold">Catálogo de Suprimentos</h1>
+        <small class="text-muted">Produtos ativos de fornecedores homologados</small>
+    </div>
+    @if (!isAuth)
+    {
+        <a asp-action="Login" class="btn btn-primary btn-sm px-3">Acessar Sistema</a>
+    }
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-sm-6 col-lg-3">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <div class="text-muted small">Itens no Catálogo</div>
+                <div class="h3 mb-0 fw-bold">@Model.Catalogo.Count</div>
             </div>
-            <div class="col-lg-6">
-                <form asp-controller="Home" asp-action="Login" method="post" class="d-flex flex-wrap gap-2 justify-content-lg-end">
-                    <select name="email" class="form-select form-select-sm w-auto" required>
-                        @foreach (var p in Model.PerfisDemo)
-                        {
-                            <option value="@p.Email">
-                                @p.Perfil — @p.Nome @(p.LimiteAlcada.HasValue ? $"(Alçada R$ {p.LimiteAlcada:N2})" : "")
-                            </option>
-                        }
-                    </select>
-                    <button type="submit" class="btn btn-primary btn-sm">Entrar com Perfil</button>
-                </form>
+        </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+        <div class="card shadow-sm border-0">
+            <div class="card-body">
+                <div class="text-muted small">Fornecedores Homologados</div>
+                <div class="h3 mb-0 fw-bold text-success">@Model.FornecedoresQualificados.Count</div>
             </div>
         </div>
     </div>
@@ -32,17 +39,17 @@
 <div class="row g-4">
     <div class="col-lg-8">
         <div class="card shadow-sm border-0">
-            <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-2">
-                <h2 class="h5 mb-0">Catálogo Público (Fornecedores Qualificados)</h2>
+            <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
+                <h2 class="h6 mb-0 fw-semibold">Produtos Disponíveis</h2>
                 <form method="get" class="d-flex gap-2">
-                    <input type="text" name="busca" value="@Model.Busca" class="form-control form-control-sm" placeholder="Buscar item ou SKU..." />
+                    <input type="text" name="busca" value="@Model.Busca" class="form-control form-control-sm" placeholder="Buscar produto ou SKU..." />
                     <button type="submit" class="btn btn-outline-primary btn-sm">Filtrar</button>
                 </form>
             </div>
             <div class="card-body p-0">
                 @if (!Model.Catalogo.Any())
                 {
-                    <div class="p-4 text-center text-muted">Nenhum item encontrado no catálogo público.</div>
+                    <div class="p-4 text-center text-muted">Nenhum item encontrado no catálogo.</div>
                 }
                 else
                 {
@@ -51,10 +58,10 @@
                             <thead class="table-light">
                                 <tr>
                                     <th>SKU</th>
-                                    <th>Item</th>
+                                    <th>Produto</th>
                                     <th>Fornecedor</th>
                                     <th>Município</th>
-                                    <th class="text-end">Preço</th>
+                                    <th class="text-end">Preço Unitário</th>
                                 </tr>
                             </thead>
                             <tbody>
@@ -68,7 +75,7 @@
                                                 @item.Categoria
                                                 @foreach (var tag in item.Tags)
                                                 {
-                                                    <span class="badge bg-info text-dark ms-1">@tag</span>
+                                                    <span class="badge bg-light text-dark border ms-1">@tag</span>
                                                 }
                                             </div>
                                         </td>
@@ -87,13 +94,13 @@
 
     <div class="col-lg-4">
         <div class="card shadow-sm border-0">
-            <div class="card-header bg-white">
-                <h2 class="h5 mb-0">Fornecedores Qualificados</h2>
+            <div class="card-header bg-white py-3">
+                <h2 class="h6 mb-0 fw-semibold">Fornecedores Homologados</h2>
             </div>
             <div class="card-body">
                 @if (!Model.FornecedoresQualificados.Any())
                 {
-                    <p class="text-muted mb-0">Nenhum fornecedor qualificado.</p>
+                    <p class="text-muted mb-0">Nenhum fornecedor homologado.</p>
                 }
                 else
                 {
@@ -106,7 +113,7 @@
                                         <div class="fw-semibold">@f.RazaoSocial</div>
                                         <small class="text-muted">CNPJ: @f.Cnpj &bull; @f.Municipio/@f.Uf</small>
                                     </div>
-                                    <span class="badge bg-success">Nota @(f.Pontuacao ?? 0)</span>
+                                    <span class="badge bg-success">Score @(f.Pontuacao ?? 0)</span>
                                 </div>
                             </div>
                         }

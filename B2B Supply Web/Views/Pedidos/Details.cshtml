@@ -1,6 +1,11 @@
 @model B2B_Supply_Web.Models.PedidoDetalheVm
+@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
 @{
     ViewData["Title"] = $"Pedido {Model.NumeroPedido}";
+    var userRole = HttpContextAccessor.HttpContext?.Session.GetString("UserRole") ?? "";
+    var podeSubmeter = userRole is "Comprador" or "Administrador";
+    var podeAprovar = userRole == "Aprovador";
 }
 
 <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
@@ -57,7 +62,7 @@
                 <h2 class="h5 mb-0">Ações de Fluxo (Submissão e Aprovação Única)</h2>
             </div>
             <div class="card-body d-flex flex-wrap gap-2">
-                @if (Model.Status == "Rascunho" || Model.Status == "DevolvidoParaAjuste")
+                @if (podeSubmeter && (Model.Status == "Rascunho" || Model.Status == "DevolvidoParaAjuste"))
                 {
                     <form asp-action="Submeter" method="post">
                         <input type="hidden" name="id" value="@Model.Id" />
@@ -65,7 +70,7 @@
                     </form>
                 }
 
-                @if (Model.Status == "AguardandoAprovacao")
+                @if (podeAprovar && Model.Status == "AguardandoAprovacao")
                 {
                     <form asp-action="Aprovar" method="post" class="d-flex gap-2">
                         <input type="hidden" name="id" value="@Model.Id" />
@@ -82,10 +87,13 @@
 
                 @if (Model.Status == "Aprovado")
                 {
-                    <form asp-action="Aprovar" method="post">
-                        <input type="hidden" name="id" value="@Model.Id" />
-                        <button type="submit" class="btn btn-outline-secondary btn-sm">Testar Bloqueio de Reaprovação</button>
-                    </form>
+                    <span class="text-success small fw-semibold">Pedido aprovado e liberado para faturamento.</span>
+                }
+
+                @if ((!podeSubmeter && (Model.Status == "Rascunho" || Model.Status == "DevolvidoParaAjuste")) ||
+                     (!podeAprovar && Model.Status == "AguardandoAprovacao"))
+                {
+                    <span class="text-muted small">Aguardando ação do perfil responsável por esta etapa (@(Model.Status == "AguardandoAprovacao" ? "Aprovador" : "Comprador")).</span>
                 }
             </div>
         </div>

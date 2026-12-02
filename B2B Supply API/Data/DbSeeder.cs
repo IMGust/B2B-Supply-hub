@@ -41,6 +41,8 @@ public static class DbSeeder
         await context.SaveChangesAsync();
 
         // 2. Usuários (Comprador, Aprovadores, Administrador)
+        const string senhaPadraoDemo = "Supply@2026";
+
         var admin = await context.Administradores.FirstOrDefaultAsync(u => u.Email == "admin@b2bsupply.local");
         if (admin is null)
         {
@@ -51,7 +53,12 @@ public static class DbSeeder
                 Email = "admin@b2bsupply.local",
                 NivelAcesso = "Full"
             };
+            admin.DefinirSenha(senhaPadraoDemo);
             context.Administradores.Add(admin);
+        }
+        else if (string.IsNullOrWhiteSpace(admin.SenhaHash))
+        {
+            admin.DefinirSenha(senhaPadraoDemo);
         }
 
         var comprador = await context.Compradores.FirstOrDefaultAsync(u => u.Email == "comprador@b2bsupply.local");
@@ -64,7 +71,12 @@ public static class DbSeeder
                 Email = "comprador@b2bsupply.local",
                 Departamento = "Suprimentos Industriais"
             };
+            comprador.DefinirSenha(senhaPadraoDemo);
             context.Compradores.Add(comprador);
+        }
+        else if (string.IsNullOrWhiteSpace(comprador.SenhaHash))
+        {
+            comprador.DefinirSenha(senhaPadraoDemo);
         }
 
         var aprovadorSenior = await context.Aprovadores.FirstOrDefaultAsync(u => u.Email == "aprovador@b2bsupply.local");
@@ -78,7 +90,12 @@ public static class DbSeeder
                 Cargo = "Gerente Financeiro",
                 LimiteAlcada = 50000.00m
             };
+            aprovadorSenior.DefinirSenha(senhaPadraoDemo);
             context.Aprovadores.Add(aprovadorSenior);
+        }
+        else if (string.IsNullOrWhiteSpace(aprovadorSenior.SenhaHash))
+        {
+            aprovadorSenior.DefinirSenha(senhaPadraoDemo);
         }
 
         var aprovadorJunior = await context.Aprovadores.FirstOrDefaultAsync(u => u.Email == "aprovador.junior@b2bsupply.local");
@@ -92,7 +109,12 @@ public static class DbSeeder
                 Cargo = "Analista de Compras",
                 LimiteAlcada = 1000.00m
             };
+            aprovadorJunior.DefinirSenha(senhaPadraoDemo);
             context.Aprovadores.Add(aprovadorJunior);
+        }
+        else if (string.IsNullOrWhiteSpace(aprovadorJunior.SenhaHash))
+        {
+            aprovadorJunior.DefinirSenha(senhaPadraoDemo);
         }
 
         await context.SaveChangesAsync();
@@ -184,7 +206,13 @@ public static class DbSeeder
                 Email = "fornecedor@b2bsupply.local",
                 FornecedorId = fornecedorAlpha.Id
             };
+            fornecedorUser.DefinirSenha(senhaPadraoDemo);
             context.FornecedorUsuarios.Add(fornecedorUser);
+            await context.SaveChangesAsync();
+        }
+        else if (string.IsNullOrWhiteSpace(fornecedorUser.SenhaHash))
+        {
+            fornecedorUser.DefinirSenha(senhaPadraoDemo);
             await context.SaveChangesAsync();
         }
 

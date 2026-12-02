@@ -1,3 +1,4 @@
+using System.Security.Claims;
 using B2B_Supply_API.Data;
 using B2B_Supply_API.DTOs;
 using B2B_Supply_API.Models.Catalogo;
@@ -29,7 +30,9 @@ public class CatalogoController : ControllerBase
                 .ThenInclude(t => t.TagItem)
             .AsQueryable();
 
-        if (fornecedorId.HasValue)
+        if (User.IsInRole("Fornecedor") && Guid.TryParse(User.FindFirstValue("FornecedorId"), out var fnId))
+            query = query.Where(i => i.FornecedorId == fnId);
+        else if (fornecedorId.HasValue)
             query = query.Where(i => i.FornecedorId == fornecedorId.Value);
 
         var itens = await query
@@ -58,7 +61,13 @@ public class CatalogoController : ControllerBase
     [Authorize(Roles = "Fornecedor,Comprador,Administrador")]
     public async Task<IActionResult> Criar([FromBody] CriarItemCatalogoDto dto)
     {
-        var fornecedor = await _db.Fornecedores.FindAsync(dto.FornecedorId);
+        var fornecedorId = dto.FornecedorId;
+        if (User.IsInRole("Fornecedor") && Guid.TryParse(User.FindFirstValue("FornecedorId"), out var fnId))
+        {
+            fornecedorId = fnId;
+        }
+
+        var fornecedor = await _db.Fornecedores.FindAsync(fornecedorId);
         if (fornecedor is null)
             return NotFound(new { mensagem = "Fornecedor não encontrado." });
 
@@ -66,12 +75,12 @@ public class CatalogoController : ControllerBase
         if (categoria is null)
             return NotFound(new { mensagem = "Categoria não encontrada." });
 
-        if (await _db.ItensCatalogo.AnyAsync(i => i.FornecedorId == dto.FornecedorId && i.Sku == dto.Sku.Trim()))
+        if (await _db.ItensCatalogo.AnyAsync(i => i.FornecedorId == fornecedorId && i.Sku == dto.Sku.Trim()))
             return Conflict(new { mensagem = "Já existe um item com este SKU para o fornecedor." });
 
         var item = new ItemCatalogo(dto.PrecoUnitario)
         {
-            FornecedorId = dto.FornecedorId,
+            FornecedorId = fornecedorId,
             CategoriaItemId = dto.CategoriaItemId,
             Sku = dto.Sku.Trim(),
             Nome = dto.Nome.Trim(),

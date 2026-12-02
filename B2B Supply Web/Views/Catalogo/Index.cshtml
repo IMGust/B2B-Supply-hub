@@ -1,0 +1,59 @@
+@model List<B2B_Supply_Web.Models.ItemCatalogoAdminVm>
+@{
+    ViewData["Title"] = "Produtos do Catálogo";
+}
+
+<div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+    <div>
+        <h1 class="h4 mb-0">Produtos do Catálogo por Fornecedor</h1>
+        <small class="text-muted">Os produtos ficam disponíveis no catálogo público e para pedidos após a qualificação do fornecedor.</small>
+    </div>
+    <a asp-action="Create" class="btn btn-primary">+ Cadastrar Produto</a>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">Nenhum produto cadastrado no catálogo para o seu escopo.</div>
+}
+else
+{
+    <div class="card shadow-sm border-0">
+        <div class="table-responsive">
+            <table class="table table-hover align-middle mb-0">
+                <thead class="table-light">
+                    <tr>
+                        <th>SKU</th>
+                        <th>Produto</th>
+                        <th>Categoria</th>
+                        <th>Fornecedor</th>
+                        <th>Status Fornecedor</th>
+                        <th class="text-end">Preço Unitário</th>
+                        <th>Situação</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td><code>@item.Sku</code></td>
+                            <td class="fw-semibold">@item.Nome</td>
+                            <td>@item.Categoria</td>
+                            <td>@item.Fornecedor</td>
+                            <td>
+                                <span class="badge @(item.FornecedorStatus == "Qualificado" ? "bg-success" : "bg-warning text-dark")">
+                                    @item.FornecedorStatus
+                                </span>
+                            </td>
+                            <td class="text-end">R$ @item.PrecoUnitario.ToString("N2") / @item.UnidadeMedida</td>
+                            <td>
+                                <span class="badge @(item.Ativo ? "bg-primary" : "bg-secondary")">
+                                    @(item.Ativo ? "Ativo" : "Inativo")
+                                </span>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+}

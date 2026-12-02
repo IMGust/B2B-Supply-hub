@@ -1,3 +1,4 @@
+using System.Security.Claims;
 using B2B_Supply_API.Data;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
@@ -7,7 +8,7 @@ namespace B2B_Supply_API.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
-[Authorize]
+[Authorize(Roles = "Aprovador,Administrador,Fornecedor")]
 public class FinanceiroController : ControllerBase
 {
     private readonly AppDbContext _db;
@@ -20,10 +21,16 @@ public class FinanceiroController : ControllerBase
     [HttpGet("compromissos")]
     public async Task<IActionResult> ListarCompromissos()
     {
-        var compromissos = await _db.CompromissosFinanceiros
+        var query = _db.CompromissosFinanceiros
             .Include(c => c.Pedido)
             .Include(c => c.Fornecedor)
             .Include(c => c.Parcelas)
+            .AsQueryable();
+
+        if (User.IsInRole("Fornecedor") && Guid.TryParse(User.FindFirstValue("FornecedorId"), out var fnId))
+            query = query.Where(c => c.FornecedorId == fnId);
+
+        var compromissos = await query
             .OrderByDescending(c => c.GeradoEm)
             .Select(c => new
             {

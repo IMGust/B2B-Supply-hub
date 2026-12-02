@@ -32,21 +32,31 @@ public class HomeController : Controller
         if (fornResp.Sucesso && fornResp.Dados is not null)
             vm.FornecedoresQualificados = fornResp.Dados;
 
-        var perfisResp = await _api.GetAsync<List<PerfilDemoVm>>("api/auth/perfis-demo");
-        if (perfisResp.Sucesso && perfisResp.Dados is not null)
-            vm.PerfisDemo = perfisResp.Dados;
-
         return View(vm);
     }
 
-    [HttpPost]
-    public async Task<IActionResult> Login(string email)
+    [HttpGet]
+    public IActionResult Login()
     {
-        var resp = await _api.PostAsync<LoginResponseVm>("api/auth/login", new { Email = email });
+        return View(new LoginFormVm());
+    }
+
+    [HttpPost]
+    public async Task<IActionResult> Login(LoginFormVm model)
+    {
+        if (!ModelState.IsValid)
+            return View(model);
+
+        var resp = await _api.PostAsync<LoginResponseVm>("api/auth/login", new
+        {
+            Email = model.Email.Trim(),
+            Senha = model.Senha
+        });
+
         if (!resp.Sucesso || resp.Dados is null)
         {
-            TempData["Erro"] = resp.Erro ?? "Falha ao autenticar.";
-            return RedirectToAction(nameof(Index));
+            ModelState.AddModelError(string.Empty, resp.Erro ?? "E-mail ou senha inválidos.");
+            return View(model);
         }
 
         HttpContext.Session.SetString("JwtToken", resp.Dados.Token);
@@ -54,17 +64,31 @@ public class HomeController : Controller
         HttpContext.Session.SetString("UserEmail", resp.Dados.Email);
         HttpContext.Session.SetString("UserRole", resp.Dados.Perfil);
         HttpContext.Session.SetString("UserAlcada", resp.Dados.LimiteAlcada?.ToString("N2") ?? "");
+        HttpContext.Session.SetString("UserFornecedorId", resp.Dados.FornecedorId?.ToString() ?? "");
 
-        TempData["Sucesso"] = $"Autenticado como {resp.Dados.Nome} ({resp.Dados.Perfil}).";
-        return RedirectToAction(nameof(Index));
+        TempData["Sucesso"] = $"Bem-vindo(a), {resp.Dados.Nome} ({resp.Dados.Perfil}).";
+        return resp.Dados.Perfil switch
+        {
+            "Comprador" => RedirectToAction("Index", "Fornecedores"),
+            "Fornecedor" => RedirectToAction("Index", "Catalogo"),
+            "Aprovador" => RedirectToAction("Index", "Pedidos"),
+            "Administrador" => RedirectToAction("Index", "Fornecedores"),
+            _ => RedirectToAction(nameof(Index))
+        };
     }
 
     [HttpPost]
     public IActionResult Logout()
     {
         HttpContext.Session.Clear();
-        TempData["Sucesso"] = "Sessão encerrada.";
+        TempData["Sucesso"] = "Sessão encerrada com sucesso.";
         return RedirectToAction(nameof(Index));
+    }
+
+    public IActionResult AcessoNegado()
+    {
+        Response.StatusCode = 403;
+        return View();
     }
 
     public IActionResult Privacy() => View();

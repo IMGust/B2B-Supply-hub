@@ -26,11 +26,12 @@ public class AuthController : ControllerBase
     public async Task<ActionResult<LoginResponseDto>> Login([FromBody] LoginRequestDto request)
     {
         var usuario = await _db.Usuarios.FirstOrDefaultAsync(u => u.Email == request.Email.Trim());
-        if (usuario is null || !usuario.Ativo)
-            return Unauthorized(new { mensagem = "Usuário não encontrado ou inativo." });
+        if (usuario is null || !usuario.Ativo || !usuario.ValidarSenha(request.Senha))
+            return Unauthorized(new { mensagem = "Credenciais inválidas ou usuário inativo." });
 
         var (token, perfil, expiraEm) = _jwtService.GerarToken(usuario);
         var limite = usuario is Aprovador aprovador ? aprovador.LimiteAlcada : (decimal?)null;
+        var fornecedorId = usuario is FornecedorUsuario fu ? fu.FornecedorId : (Guid?)null;
 
         return Ok(new LoginResponseDto(
             usuario.Id,
@@ -38,6 +39,7 @@ public class AuthController : ControllerBase
             usuario.Email,
             perfil,
             limite,
+            fornecedorId,
             token,
             expiraEm));
     }

@@ -11,6 +11,17 @@ public class PerfilDemoVm
     public decimal? LimiteAlcada { get; set; }
 }
 
+public class LoginFormVm
+{
+    [Required(ErrorMessage = "O e-mail é obrigatório.")]
+    [EmailAddress(ErrorMessage = "Informe um e-mail válido.")]
+    public string Email { get; set; } = string.Empty;
+
+    [Required(ErrorMessage = "A senha é obrigatória.")]
+    [DataType(DataType.Password)]
+    public string Senha { get; set; } = string.Empty;
+}
+
 public class LoginResponseVm
 {
     public Guid UsuarioId { get; set; }
@@ -18,6 +29,7 @@ public class LoginResponseVm
     public string Email { get; set; } = string.Empty;
     public string Perfil { get; set; } = string.Empty;
     public decimal? LimiteAlcada { get; set; }
+    public Guid? FornecedorId { get; set; }
     public string Token { get; set; } = string.Empty;
     public DateTime ExpiraEm { get; set; }
 }
@@ -127,9 +139,56 @@ public class CondicaoPagamentoVm
     public int PrazoDiasPrimeiraParcela { get; set; }
 }
 
+public class CategoriaItemVm
+{
+    public Guid Id { get; set; }
+    public string Codigo { get; set; } = string.Empty;
+    public string Nome { get; set; } = string.Empty;
+}
+
+public class TagItemVm
+{
+    public Guid Id { get; set; }
+    public string Nome { get; set; } = string.Empty;
+}
+
 public class ParametrosVm
 {
+    public List<CategoriaItemVm> Categorias { get; set; } = new();
+    public List<TagItemVm> Tags { get; set; } = new();
     public List<CondicaoPagamentoVm> CondicoesPagamento { get; set; } = new();
+}
+
+public class ItemCatalogoAdminVm
+{
+    public Guid Id { get; set; }
+    public Guid FornecedorId { get; set; }
+    public string Fornecedor { get; set; } = string.Empty;
+    public string FornecedorStatus { get; set; } = string.Empty;
+    public Guid CategoriaItemId { get; set; }
+    public string Categoria { get; set; } = string.Empty;
+    public string Sku { get; set; } = string.Empty;
+    public string Nome { get; set; } = string.Empty;
+    public string UnidadeMedida { get; set; } = string.Empty;
+    public decimal PrecoUnitario { get; set; }
+    public bool Ativo { get; set; }
+}
+
+public class CriarItemCatalogoVm
+{
+    [Required(ErrorMessage = "Selecione o fornecedor.")]
+    public Guid FornecedorId { get; set; }
+    [Required(ErrorMessage = "Selecione a categoria.")]
+    public Guid CategoriaItemId { get; set; }
+    [Required(ErrorMessage = "O SKU é obrigatório.")]
+    public string Sku { get; set; } = string.Empty;
+    [Required(ErrorMessage = "O nome do produto é obrigatório.")]
+    public string Nome { get; set; } = string.Empty;
+    [Required(ErrorMessage = "A unidade de medida é obrigatória.")]
+    public string UnidadeMedida { get; set; } = "UN";
+    [Range(0.01, double.MaxValue, ErrorMessage = "O preço deve ser maior que zero.")]
+    public decimal PrecoUnitario { get; set; }
+    public List<Guid> TagIds { get; set; } = new();
 }
 
 public class PedidoResumoVm

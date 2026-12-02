@@ -1,9 +1,11 @@
+using B2B_Supply_Web.Filters;
 using B2B_Supply_Web.Models;
 using B2B_Supply_Web.Services;
 using Microsoft.AspNetCore.Mvc;
 
 namespace B2B_Supply_Web.Controllers;
 
+[RoleAuthorize("Comprador", "Aprovador", "Fornecedor", "Administrador")]
 public class PedidosController : Controller
 {
     private readonly B2BApiClient _api;
@@ -25,6 +27,7 @@ public class PedidosController : Controller
         return View(resp.Dados ?? new List<PedidoResumoVm>());
     }
 
+    [RoleAuthorize("Comprador", "Administrador")]
     public async Task<IActionResult> Create()
     {
         await CarregarSelectsAsync();
@@ -32,6 +35,7 @@ public class PedidosController : Controller
     }
 
     [HttpPost]
+    [RoleAuthorize("Comprador", "Administrador")]
     public async Task<IActionResult> Create(CriarPedidoFormVm model)
     {
         if (!ModelState.IsValid)
@@ -72,6 +76,7 @@ public class PedidosController : Controller
     }
 
     [HttpPost]
+    [RoleAuthorize("Comprador", "Administrador")]
     public async Task<IActionResult> Submeter(Guid id)
     {
         var resp = await _api.PostAsync<object>($"api/pedidos/{id}/submeter");
@@ -84,6 +89,7 @@ public class PedidosController : Controller
     }
 
     [HttpPost]
+    [RoleAuthorize("Aprovador")]
     public async Task<IActionResult> Aprovar(Guid id, string? justificativa)
     {
         var resp = await _api.PostAsync<object>($"api/pedidos/{id}/aprovar", new { Justificativa = justificativa });
@@ -96,6 +102,7 @@ public class PedidosController : Controller
     }
 
     [HttpPost]
+    [RoleAuthorize("Aprovador")]
     public async Task<IActionResult> Rejeitar(Guid id, string motivo, bool devolverParaAjuste = false)
     {
         var resp = await _api.PostAsync<object>($"api/pedidos/{id}/rejeitar", new
@@ -120,7 +127,7 @@ public class PedidosController : Controller
         var paramResp = await _api.GetAsync<ParametrosVm>("api/publico/parametros");
         ViewBag.Condicoes = paramResp.Dados?.CondicoesPagamento ?? new List<CondicaoPagamentoVm>();
 
-        var catResp = await _api.GetAsync<List<CatalogoPublicoItemVm>>("api/publico/catalogo");
-        ViewBag.ItensCatalogo = catResp.Dados ?? new List<CatalogoPublicoItemVm>();
+        var catResp = await _api.GetAsync<List<ItemCatalogoAdminVm>>("api/catalogo");
+        ViewBag.ItensCatalogo = (catResp.Dados ?? new List<ItemCatalogoAdminVm>()).Where(i => i.Ativo).ToList();
     }
 }
