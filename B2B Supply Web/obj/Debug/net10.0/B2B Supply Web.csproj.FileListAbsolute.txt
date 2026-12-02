@@ -1,0 +1,98 @@
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\appsettings.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.staticwebassets.runtime.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.staticwebassets.endpoints.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.exe
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.deps.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.runtimeconfig.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.pdb
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.AssemblyInfoInputs.cache
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.AssemblyInfo.cs
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.csproj.CoreCompileInputs.cache
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.RazorAssemblyInfo.cache
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.RazorAssemblyInfo.cs
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.sourcelink.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\scopedcss\bundle\B2B Supply Web.styles.css
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\scopedcss\projectbundle\B2B Supply Web.bundle.scp.css
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\pb160nkpny-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\q74wjrma3i-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\n71pb54ycw-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\nlrt9h0igx-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\wab8ee4dof-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\zgx25a3sib-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\9g82v6d91w-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\gws1u1ndo9-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\pd077hr3fr-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\tj2inmr7vq-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\xx01l1k2f1-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\3elmlnajcp-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\oacx4i2evm-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\qo3bhk2g32-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\aqh4efdnkk-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\11kn2zrs2f-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\7dt78auz7n-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\ng013rjzqc-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\4g7bjpm6jt-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\bks2q2f52o-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\9dkyys2709-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\8rdysrk5jb-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\aa9oqqrw2t-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\xxsnkrhsxs-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\mvezfhpd6p-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\10yvg2y1bi-{0}-06098lyss8-06098lyss8.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\e2httfgq5y-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\ftnlzzqbgr-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\l10kbl9y6z-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\l7gvds0faf-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\ey528xyugs-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\1ad7lzsyv5-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\twemj6f11j-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\lvczidl7sa-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\aeqcspyqhj-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\pc47fqxqnz-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\bcs5mb8fbz-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\gpkk1z642a-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\xnu1od46mm-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\2rfzmcpgqp-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\094d31kif3-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\w4vcjpaty6-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\gruvsbt7bn-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\84ngpj56mu-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\l59isbbdwz-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\8y9iua3far-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\2qi31r8b78-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\0u16525090-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\p01yedlcen-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\2l9nmibn2d-{0}-356vix0kms-356vix0kms.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\o16e249xtv-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\l8jbf5y1d5-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\l2togq87ts-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\f0awvaqdj4-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\whcyjv0628-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\ed1n2u4611-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\iyjysqyrmx-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\gukp443ezj-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\j1tbz54lj3-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\hqk5z3m4yp-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\07tphog3rt-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\wmipslyeml-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\t41fcqmg58-{0}-z2crpoomev-z2crpoomev.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\5ree93v9sv-{0}-z2crpoomev-z2crpoomev.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\refint\B2B Supply Web.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.pdb
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.genruntimeconfig.cache
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\ref\B2B Supply Web.dll

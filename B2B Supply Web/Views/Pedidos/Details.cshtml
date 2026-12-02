@@ -1,0 +1,152 @@
+@model B2B_Supply_Web.Models.PedidoDetalheVm
+@{
+    ViewData["Title"] = $"Pedido {Model.NumeroPedido}";
+}
+
+<div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+    <div>
+        <h1 class="h4 mb-0">Pedido <code>@Model.NumeroPedido</code></h1>
+        <small class="text-muted">
+            Fornecedor: <strong>@Model.Fornecedor?.RazaoSocial</strong> &bull;
+            Comprador: <strong>@Model.Comprador?.Nome</strong> &bull;
+            Condição: <strong>@Model.CondicaoPagamento?.Descricao</strong>
+        </small>
+    </div>
+    <div class="d-flex gap-2 align-items-center">
+        <span class="badge bg-primary fs-6">@Model.Status</span>
+        <a asp-action="Index" class="btn btn-outline-secondary btn-sm">Voltar</a>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-8">
+        <div class="card shadow-sm border-0 mb-4">
+            <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                <h2 class="h5 mb-0">Itens do Pedido</h2>
+                <span class="fw-bold fs-5 text-success">Total: R$ @Model.ValorTotal.ToString("N2")</span>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-sm align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th>SKU</th>
+                            <th>Item</th>
+                            <th class="text-end">Qtd</th>
+                            <th class="text-end">Unitário</th>
+                            <th class="text-end">Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.Itens)
+                        {
+                            <tr>
+                                <td><code>@item.Sku</code></td>
+                                <td>@item.NomeItem</td>
+                                <td class="text-end">@item.Quantidade.ToString("N2")</td>
+                                <td class="text-end">R$ @item.PrecoUnitarioSnapshot.ToString("N2")</td>
+                                <td class="text-end fw-semibold">R$ @item.Subtotal.ToString("N2")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="card shadow-sm border-0 mb-4">
+            <div class="card-header bg-white">
+                <h2 class="h5 mb-0">Ações de Fluxo (Submissão e Aprovação Única)</h2>
+            </div>
+            <div class="card-body d-flex flex-wrap gap-2">
+                @if (Model.Status == "Rascunho" || Model.Status == "DevolvidoParaAjuste")
+                {
+                    <form asp-action="Submeter" method="post">
+                        <input type="hidden" name="id" value="@Model.Id" />
+                        <button type="submit" class="btn btn-warning">Submeter para Aprovação</button>
+                    </form>
+                }
+
+                @if (Model.Status == "AguardandoAprovacao")
+                {
+                    <form asp-action="Aprovar" method="post" class="d-flex gap-2">
+                        <input type="hidden" name="id" value="@Model.Id" />
+                        <input type="text" name="justificativa" class="form-control form-control-sm" placeholder="Justificativa (opcional)" />
+                        <button type="submit" class="btn btn-success">Aprovar Pedido (Liberação Única)</button>
+                    </form>
+
+                    <form asp-action="Rejeitar" method="post" class="d-flex gap-2">
+                        <input type="hidden" name="id" value="@Model.Id" />
+                        <input type="text" name="motivo" class="form-control form-control-sm" placeholder="Motivo da rejeição" required />
+                        <button type="submit" class="btn btn-outline-danger">Rejeitar</button>
+                    </form>
+                }
+
+                @if (Model.Status == "Aprovado")
+                {
+                    <form asp-action="Aprovar" method="post">
+                        <input type="hidden" name="id" value="@Model.Id" />
+                        <button type="submit" class="btn btn-outline-secondary btn-sm">Testar Bloqueio de Reaprovação</button>
+                    </form>
+                }
+            </div>
+        </div>
+
+        @if (Model.CompromissoFinanceiro is not null)
+        {
+            <div class="card shadow-sm border-success">
+                <div class="card-header bg-success text-white d-flex justify-content-between">
+                    <h2 class="h5 mb-0">Compromisso Financeiro Gerado</h2>
+                    <span>@Model.CompromissoFinanceiro.Status</span>
+                </div>
+                <div class="card-body">
+                    <p class="mb-2">
+                        ID: <code>@Model.CompromissoFinanceiro.Id</code> &bull;
+                        Valor Total: <strong>R$ @Model.CompromissoFinanceiro.ValorTotal.ToString("N2")</strong>
+                    </p>
+                    <div class="table-responsive">
+                        <table class="table table-sm mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Parcela</th>
+                                    <th>Vencimento</th>
+                                    <th class="text-end">Valor</th>
+                                    <th>Situação</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var pf in Model.CompromissoFinanceiro.Parcelas)
+                                {
+                                    <tr>
+                                        <td>#@pf.NumeroParcela</td>
+                                        <td>@pf.DataVencimento.ToString("dd/MM/yyyy")</td>
+                                        <td class="text-end">R$ @pf.Valor.ToString("N2")</td>
+                                        <td>@(pf.Paga ? "Paga" : "Em Aberto")</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+
+    <div class="col-lg-4">
+        <div class="card shadow-sm border-0">
+            <div class="card-header bg-white">
+                <h2 class="h5 mb-0">Histórico de Status</h2>
+            </div>
+            <div class="card-body">
+                <ul class="list-group list-group-flush">
+                    @foreach (var h in Model.HistoricoStatus)
+                    {
+                        <li class="list-group-item px-0">
+                            <div class="fw-semibold small">@h.StatusAnterior &rarr; @h.StatusNovo</div>
+                            <div class="small text-muted">@h.Observacao</div>
+                            <div class="text-muted" style="font-size:0.75rem">@h.RegistradoEm.ToString("dd/MM/yyyy HH:mm:ss") UTC</div>
+                        </li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>

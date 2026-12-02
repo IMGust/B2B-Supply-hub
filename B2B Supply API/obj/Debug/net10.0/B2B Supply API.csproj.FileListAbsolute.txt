@@ -211,3 +211,8 @@ C:\Users\parti\source\repos\B2B Supply\B2B Supply API\obj\Debug\net10.0\refint\B
 C:\Users\parti\source\repos\B2B Supply\B2B Supply API\obj\Debug\net10.0\B2B Supply API.pdb
 C:\Users\parti\source\repos\B2B Supply\B2B Supply API\obj\Debug\net10.0\B2B Supply API.genruntimeconfig.cache
 C:\Users\parti\source\repos\B2B Supply\B2B Supply API\obj\Debug\net10.0\ref\B2B Supply API.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply API\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply API\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply API\obj\Debug\net10.0\B2B Supply API.sourcelink.json

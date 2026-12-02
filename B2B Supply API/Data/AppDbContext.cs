@@ -245,5 +245,15 @@ public class AppDbContext : DbContext
             .WithMany(c => c.Parcelas)
             .HasForeignKey(pf => pf.CompromissoFinanceiroId)
             .OnDelete(DeleteBehavior.Cascade);
+
+        // Todas as entidades geram Guid.NewGuid() no domínio; evita que EF Core marque filhos adicionados como Modified
+        foreach (var entityType in modelBuilder.Model.GetEntityTypes())
+        {
+            var idProp = entityType.FindProperty("Id");
+            if (idProp is not null && idProp.ClrType == typeof(Guid))
+            {
+                idProp.ValueGenerated = Microsoft.EntityFrameworkCore.Metadata.ValueGenerated.Never;
+            }
+        }
     }
 }

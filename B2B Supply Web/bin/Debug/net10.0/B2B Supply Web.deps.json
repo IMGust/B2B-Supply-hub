@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "B2B Supply Web/1.0.0": {
+        "runtime": {
+          "B2B Supply Web.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "B2B Supply Web/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

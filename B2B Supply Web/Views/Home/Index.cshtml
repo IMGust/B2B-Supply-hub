@@ -1,8 +1,118 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+﻿@model B2B_Supply_Web.Models.HomeIndexVm
+@{
+    ViewData["Title"] = "Catálogo Público & Acesso";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="card shadow-sm mb-4 border-0">
+    <div class="card-body">
+        <div class="row align-items-center g-3">
+            <div class="col-lg-6">
+                <h1 class="h4 mb-1">Portal B2B Supply Hub</h1>
+                <p class="text-muted mb-0">
+                    Consulte o catálogo público de fornecedores qualificados ou selecione um perfil de demonstração para operar o fluxo completo.
+                </p>
+            </div>
+            <div class="col-lg-6">
+                <form asp-controller="Home" asp-action="Login" method="post" class="d-flex flex-wrap gap-2 justify-content-lg-end">
+                    <select name="email" class="form-select form-select-sm w-auto" required>
+                        @foreach (var p in Model.PerfisDemo)
+                        {
+                            <option value="@p.Email">
+                                @p.Perfil — @p.Nome @(p.LimiteAlcada.HasValue ? $"(Alçada R$ {p.LimiteAlcada:N2})" : "")
+                            </option>
+                        }
+                    </select>
+                    <button type="submit" class="btn btn-primary btn-sm">Entrar com Perfil</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-8">
+        <div class="card shadow-sm border-0">
+            <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <h2 class="h5 mb-0">Catálogo Público (Fornecedores Qualificados)</h2>
+                <form method="get" class="d-flex gap-2">
+                    <input type="text" name="busca" value="@Model.Busca" class="form-control form-control-sm" placeholder="Buscar item ou SKU..." />
+                    <button type="submit" class="btn btn-outline-primary btn-sm">Filtrar</button>
+                </form>
+            </div>
+            <div class="card-body p-0">
+                @if (!Model.Catalogo.Any())
+                {
+                    <div class="p-4 text-center text-muted">Nenhum item encontrado no catálogo público.</div>
+                }
+                else
+                {
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>SKU</th>
+                                    <th>Item</th>
+                                    <th>Fornecedor</th>
+                                    <th>Município</th>
+                                    <th class="text-end">Preço</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model.Catalogo)
+                                {
+                                    <tr>
+                                        <td><code>@item.Sku</code></td>
+                                        <td>
+                                            <div class="fw-semibold">@item.Nome</div>
+                                            <div class="small text-muted">
+                                                @item.Categoria
+                                                @foreach (var tag in item.Tags)
+                                                {
+                                                    <span class="badge bg-info text-dark ms-1">@tag</span>
+                                                }
+                                            </div>
+                                        </td>
+                                        <td>@item.Fornecedor</td>
+                                        <td>@(item.Municipio ?? "-")</td>
+                                        <td class="text-end fw-semibold">R$ @item.PrecoUnitario.ToString("N2") / @item.UnidadeMedida</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="card shadow-sm border-0">
+            <div class="card-header bg-white">
+                <h2 class="h5 mb-0">Fornecedores Qualificados</h2>
+            </div>
+            <div class="card-body">
+                @if (!Model.FornecedoresQualificados.Any())
+                {
+                    <p class="text-muted mb-0">Nenhum fornecedor qualificado.</p>
+                }
+                else
+                {
+                    <div class="list-group list-group-flush">
+                        @foreach (var f in Model.FornecedoresQualificados)
+                        {
+                            <div class="list-group-item px-0">
+                                <div class="d-flex justify-content-between align-items-start">
+                                    <div>
+                                        <div class="fw-semibold">@f.RazaoSocial</div>
+                                        <small class="text-muted">CNPJ: @f.Cnpj &bull; @f.Municipio/@f.Uf</small>
+                                    </div>
+                                    <span class="badge bg-success">Nota @(f.Pontuacao ?? 0)</span>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
 </div>

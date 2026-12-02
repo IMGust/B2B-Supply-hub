@@ -1,0 +1,89 @@
+@model List<B2B_Supply_Web.Models.FornecedorDetalheVm>
+@{
+    ViewData["Title"] = "Fornecedores & Qualificação";
+}
+
+<div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+    <div>
+        <h1 class="h4 mb-0">Fornecedores e Qualificação</h1>
+        <small class="text-muted">Cadastro integrado à BrasilAPI (CNPJ/CEP) com normalização de município.</small>
+    </div>
+    <a asp-action="Create" class="btn btn-primary">+ Novo Fornecedor (BrasilAPI)</a>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">Nenhum fornecedor carregado. Certifique-se de estar autenticado para visualizar todos os fornecedores.</div>
+}
+else
+{
+    <div class="row g-3">
+        @foreach (var f in Model)
+        {
+            var badgeClass = f.StatusQualificacao switch
+            {
+                "Qualificado" => "bg-success",
+                "Rejeitado" => "bg-danger",
+                "Suspenso" => "bg-secondary",
+                _ => "bg-warning text-dark"
+            };
+            <div class="col-12">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <div class="d-flex flex-wrap justify-content-between align-items-start gap-2">
+                            <div>
+                                <h2 class="h5 mb-1">@f.RazaoSocial</h2>
+                                <div class="text-muted small">
+                                    CNPJ: <code>@f.Cnpj</code>
+                                    @if (!string.IsNullOrEmpty(f.NomeFantasia))
+                                    {
+                                        <span>&bull; Fantasia: @f.NomeFantasia</span>
+                                    }
+                                    @if (f.Endereco?.Municipio is not null)
+                                    {
+                                        <span>&bull; Município Normalizado: <strong>@f.Endereco.Municipio.Nome/@f.Endereco.Municipio.Uf</strong> (CEP @f.Endereco.Cep)</span>
+                                    }
+                                </div>
+                            </div>
+                            <span class="badge @badgeClass fs-6">@f.StatusQualificacao</span>
+                        </div>
+
+                        @if (f.FichaQualificacao is not null)
+                        {
+                            <div class="mt-2 small text-success">
+                                Ficha de Qualificação: Pontuação <strong>@f.FichaQualificacao.Pontuacao/100</strong> &mdash; @f.FichaQualificacao.Observacoes
+                            </div>
+                        }
+
+                        @if (f.StatusQualificacao != "Qualificado")
+                        {
+                            <hr />
+                            <form asp-action="Qualificar" method="post" class="row g-2 align-items-end">
+                                <input type="hidden" name="id" value="@f.Id" />
+                                <div class="col-md-2">
+                                    <label class="form-label form-label-sm">Pontuação (0-100)</label>
+                                    <input type="number" name="pontuacao" value="85" min="0" max="100" class="form-control form-control-sm" required />
+                                </div>
+                                <div class="col-md-2">
+                                    <label class="form-label form-label-sm">Documento</label>
+                                    <input type="text" name="tipoDocumento" value="CND Federal" class="form-control form-control-sm" required />
+                                </div>
+                                <div class="col-md-2">
+                                    <label class="form-label form-label-sm">Nº Documento</label>
+                                    <input type="text" name="numeroDocumento" value="DOC-2026-99" class="form-control form-control-sm" required />
+                                </div>
+                                <div class="col-md-3">
+                                    <label class="form-label form-label-sm">Observações</label>
+                                    <input type="text" name="observacoes" value="Qualificado via portal" class="form-control form-control-sm" />
+                                </div>
+                                <div class="col-md-3 d-grid">
+                                    <button type="submit" class="btn btn-success btn-sm">Qualificar e Normalizar CEP</button>
+                                </div>
+                            </form>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

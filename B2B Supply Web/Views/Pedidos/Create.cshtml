@@ -1,0 +1,58 @@
+@model B2B_Supply_Web.Models.CriarPedidoFormVm
+@using B2B_Supply_Web.Models
+@{
+    ViewData["Title"] = "Emitir Pedido";
+    var fornecedores = ViewBag.Fornecedores as List<FornecedorDetalheVm> ?? new();
+    var condicoes = ViewBag.Condicoes as List<CondicaoPagamentoVm> ?? new();
+    var itens = ViewBag.ItensCatalogo as List<CatalogoPublicoItemVm> ?? new();
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h4 mb-0">Emitir Pedido de Compra</h1>
+    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">Voltar</a>
+</div>
+
+<div class="card shadow-sm border-0">
+    <div class="card-body">
+        <form asp-action="Create" method="post" class="row g-3">
+            <div class="col-md-6">
+                <label asp-for="FornecedorId" class="form-label">Fornecedor (regra exige Qualificado)</label>
+                <select asp-for="FornecedorId" class="form-select" required>
+                    @foreach (var f in fornecedores)
+                    {
+                        <option value="@f.Id">@f.RazaoSocial [@f.StatusQualificacao]</option>
+                    }
+                </select>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="CondicaoPagamentoId" class="form-label">Condição de Pagamento</label>
+                <select asp-for="CondicaoPagamentoId" class="form-select" required>
+                    @foreach (var c in condicoes)
+                    {
+                        <option value="@c.Id">@c.Descricao</option>
+                    }
+                </select>
+            </div>
+
+            <div class="col-md-8">
+                <label asp-for="ItemCatalogoId" class="form-label">Item do Catálogo</label>
+                <select asp-for="ItemCatalogoId" class="form-select" required>
+                    @foreach (var item in itens)
+                    {
+                        <option value="@item.Id">@item.Sku — @item.Nome (R$ @item.PrecoUnitario.ToString("N2") / @item.UnidadeMedida)</option>
+                    }
+                </select>
+            </div>
+
+            <div class="col-md-4">
+                <label asp-for="Quantidade" class="form-label">Quantidade</label>
+                <input asp-for="Quantidade" type="number" min="1" step="1" class="form-control" required />
+            </div>
+
+            <div class="col-12 d-flex justify-content-end">
+                <button type="submit" class="btn btn-primary">Emitir Pedido (Rascunho)</button>
+            </div>
+        </form>
+    </div>
+</div>
