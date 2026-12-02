@@ -1,0 +1,249 @@
+@startuml
+left to right direction
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam packageStyle rectangle
+
+' ===================== ENUMS =====================
+enum StatusQualificacao {
+  Pendente
+  Qualificado
+  Rejeitado
+  Suspenso
+}
+
+enum StatusPedido {
+  Rascunho
+  AguardandoAprovacao
+  Aprovado
+  Rejeitado
+  DevolvidoParaAjuste
+}
+
+enum StatusCompromisso {
+  Comprometido
+  ParcialmentePago
+  Pago
+  Cancelado
+}
+
+' ===================== HERANÇA DE USUÁRIOS =====================
+abstract class Usuario {
+  +Id : Guid
+  +Nome : string
+  +Email : string
+  +Ativo : bool
+  +CriadoEm : DateTime
+  +AlterarStatus(ativo : bool) : void
+}
+
+class Comprador extends Usuario {
+  +Departamento : string
+  +CriarPedido(...) : Pedido
+}
+
+class Aprovador extends Usuario {
+  +Cargo : string
+  +LimiteAlcada : decimal
+  +PodeAprovar(valor : decimal) : bool
+}
+
+class FornecedorUsuario extends Usuario {
+  +FornecedorId : Guid
+}
+
+class Administrador extends Usuario {
+  +NivelAcesso : string
+}
+
+' ===================== LOCALIZAÇÃO E QUALIFICAÇÃO =====================
+class Municipio {
+  +Id : Guid
+  +CodigoIbge : string
+  +Nome : string
+  +Uf : string
+}
+
+class Endereco {
+  +Id : Guid
+  +Cep : string
+  +Logradouro : string
+  +Numero : string
+  +Complemento : string
+  +Bairro : string
+  +MunicipioId : Guid
+}
+
+class Fornecedor {
+  +Id : Guid
+  +Cnpj : string
+  +RazaoSocial : string
+  +NomeFantasia : string
+  +StatusQualificacao : StatusQualificacao
+  +EnderecoId : Guid
+  +Qualificar(aprovadoPorId : Guid) : void
+  +AtualizarMunicipioNormalizado(municipio : Municipio) : void
+}
+
+class FichaQualificacao {
+  +Id : Guid
+  +FornecedorId : Guid
+  +Pontuacao : int
+  +Observacoes : string
+  +DataAvaliacao : DateTime
+  +AptaParaQualificacao() : bool
+}
+
+class DocumentoQualificacao {
+  +Id : Guid
+  +FichaQualificacaoId : Guid
+  +TipoDocumento : string
+  +NumeroDocumento : string
+  +ValidoAte : DateTime?
+  +EstaValido(dataReferencia : DateTime) : bool
+}
+
+' ===================== CATÁLOGO (INCLUINDO N:N) =====================
+class CategoriaItem {
+  +Id : Guid
+  +Codigo : string
+  +Nome : string
+  +Ativa : bool
+}
+
+class ItemCatalogo {
+  +Id : Guid
+  +FornecedorId : Guid
+  +CategoriaItemId : Guid
+  +Sku : string
+  +Nome : string
+  +UnidadeMedida : string
+  +PrecoUnitario : decimal
+  +Ativo : bool
+  +AtualizarPreco(novoPreco : decimal) : void
+}
+
+class TagItem {
+  +Id : Guid
+  +Nome : string
+}
+
+' Relação N:N explícita entre ItemCatalogo e TagItem
+class ItemCatalogoTag {
+  +ItemCatalogoId : Guid
+  +TagItemId : Guid
+  +AdicionadoEm : DateTime
+}
+
+' ===================== PEDIDOS E APROVAÇÃO ÚNICA =====================
+class CondicaoPagamento {
+  +Id : Guid
+  +Descricao : string
+  +QuantidadeParcelas : int
+  +PrazoDiasPrimeiraParcela : int
+}
+
+class Pedido {
+  +Id : Guid
+  +NumeroPedido : string
+  +FornecedorId : Guid
+  +CompradorId : Guid
+  +CondicaoPagamentoId : Guid
+  +Status : StatusPedido
+  +ValorTotal : decimal
+  +SubmeterAprovacao() : void
+  +AprovarUnicaVez(aprovador : Aprovador) : CompromissoFinanceiro
+  +Rejeitar(motivo : string) : void
+}
+
+class ItemPedido {
+  +Id : Guid
+  +PedidoId : Guid
+  +ItemCatalogoId : Guid
+  +Quantidade : decimal
+  +PrecoUnitarioSnapshot : decimal
+  +Subtotal : decimal
+  +CalcularSubtotal() : decimal
+}
+
+class HistoricoStatusPedido {
+  +Id : Guid
+  +PedidoId : Guid
+  +StatusAnterior : StatusPedido
+  +StatusNovo : StatusPedido
+  +Observacao : string
+  +RegistradoEm : DateTime
+}
+
+class AprovacaoPedido {
+  +Id : Guid
+  +PedidoId : Guid
+  +AprovadorId : Guid
+  +Aprovado : bool
+  +Justificativa : string
+  +DataDecisao : DateTime
+}
+
+' ===================== FINANCEIRO E INTEGRAÇÃO EXTERNA =====================
+class CompromissoFinanceiro {
+  +Id : Guid
+  +PedidoId : Guid
+  +FornecedorId : Guid
+  +ValorTotal : decimal
+  +Status : StatusCompromisso
+  +GeradoEm : DateTime
+  +GerarParcelas(condicao : CondicaoPagamento) : void
+}
+
+class ParcelaFinanceira {
+  +Id : Guid
+  +CompromissoFinanceiroId : Guid
+  +NumeroParcela : int
+  +Valor : decimal
+  +DataVencimento : DateTime
+  +Paga : bool
+}
+
+class LogIntegracaoExterna {
+  +Id : Guid
+  +Provedor : string
+  +ChaveConsulta : string
+  +Sucesso : bool
+  +CodigoStatusHttp : int?
+  +MensagemErro : string
+  +PayloadResumo : string
+  +ConsultadoEm : DateTime
+}
+
+' ===================== RELACIONAMENTOS =====================
+' Localização e Fornecedor (1:1 / 1:N)
+Municipio "1" --> "0..*" Endereco : possui >
+Fornecedor "1" --> "1" Endereco : possui endereco >
+Fornecedor "1" --> "1" FichaQualificacao : possui ficha >
+FichaQualificacao "1" --> "0..*" DocumentoQualificacao : contem >
+Fornecedor "1" --> "0..*" FornecedorUsuario : possui usuarios >
+
+' Catálogo (1:N e N:N)
+Fornecedor "1" --> "0..*" ItemCatalogo : oferta >
+CategoriaItem "1" --> "0..*" ItemCatalogo : classifica >
+ItemCatalogo "1" --> "0..*" ItemCatalogoTag : possui >
+TagItem "1" --> "0..*" ItemCatalogoTag : vincula >
+
+' Pedidos e Aprovação (1:N e 1:1)
+Fornecedor "1" --> "0..*" Pedido : recebe >
+Comprador "1" --> "0..*" Pedido : emite >
+CondicaoPagamento "1" --> "0..*" Pedido : define >
+Pedido "1" --> "1..*" ItemPedido : compoe >
+ItemCatalogo "1" --> "0..*" ItemPedido : referencia >
+Pedido "1" --> "0..*" HistoricoStatusPedido : registra >
+Pedido "1" --> "0..1" AprovacaoPedido : possui decisao >
+Aprovador "1" --> "0..*" AprovacaoPedido : decide >
+
+' Compromisso Financeiro (1:1 e 1:N)
+Pedido "1" --> "0..1" CompromissoFinanceiro : origina >
+Fornecedor "1" --> "0..*" CompromissoFinanceiro : favorece >
+CompromissoFinanceiro "1" --> "1..*" ParcelaFinanceira : divide em >
+
+' Auditoria de Integração
+LogIntegracaoExterna ..> Fornecedor : apoia consulta >
+@enduml

@@ -1,0 +1,78 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+skinparam shadowing false
+skinparam actorStyle awesome
+
+actor "Visitante / Cliente API" as Visitante
+actor "Fornecedor" as Fornecedor
+actor "Comprador" as Comprador
+actor "Aprovador" as Aprovador
+actor "Administrador" as Admin
+actor "BrasilAPI" as BrasilAPI <<external>>
+
+rectangle "B2B Supply Hub" {
+  package "Catálogo e Consulta Pública" {
+    usecase "UC-05: Consultar Catálogo e\nInformações Públicas" as UC05
+    usecase "UC-04: Gerenciar Catálogo\nde Produtos/Itens" as UC04
+  }
+
+  package "Qualificação e Fornecedores" {
+    usecase "UC-02: Manter Fornecedor e\nFicha de Qualificação (CRUD)" as UC02
+    usecase "UC-01: Consultar CNPJ e CEP\nvia BrasilAPI" as UC01
+    usecase "UC-03: Qualificar Fornecedor\ne Normalizar Município" as UC03
+    usecase "Tratar Falha / Indisponibilidade\nda Integração Externa" as UC_ErroExt
+  }
+
+  package "Pedidos e Aprovação" {
+    usecase "UC-06: Emitir Pedido\nde Compra" as UC06
+    usecase "UC-07: Submeter Pedido\npara Aprovação" as UC07
+    usecase "UC-08: Aprovar Pedido\n(Liberação Única)" as UC08
+    usecase "UC-09: Rejeitar / Devolver\nPedido para Ajuste" as UC09
+    usecase "Bloquear Reaprovação ou\nAprovação Não Autorizada" as UC_BloqApr
+  }
+
+  package "Financeiro e Administração" {
+    usecase "Gerar Compromisso\nFinanceiro" as UC_CompFin
+    usecase "UC-10: Consultar Pedidos e\nCompromissos Financeiros" as UC10
+    usecase "UC-11: Administrar Usuários,\nPerfis e Parâmetros/Alçadas" as UC11
+  }
+}
+
+' Associações principais com atores
+Visitante --> UC05
+
+Fornecedor --> UC04
+Fornecedor --> UC10
+
+Comprador --> UC02
+Comprador --> UC03
+Comprador --> UC04
+Comprador --> UC06
+Comprador --> UC07
+Comprador --> UC10
+
+Aprovador --> UC08
+Aprovador --> UC09
+Aprovador --> UC10
+
+Admin --> UC02
+Admin --> UC03
+Admin --> UC04
+Admin --> UC10
+Admin --> UC11
+
+' Integração externa
+UC01 --> BrasilAPI
+
+' Relacionamentos include / extend
+UC03 ..> UC01 : <<include>>
+UC01 ..> UC_ErroExt : <<extend>>\n[entrada inválida, sem resultado\nou indisponibilidade]
+
+UC06 ..> UC03 : <<include>>\n[exige fornecedor qualificado]
+UC07 ..> UC06 : <<include>>
+
+UC08 ..> UC_CompFin : <<include>>\n[gera compromisso financeiro]
+UC08 ..> UC_BloqApr : <<extend>>\n[já aprovado ou sem permissão]
+
+@enduml
