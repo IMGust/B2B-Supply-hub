@@ -22,7 +22,6 @@ C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\rjsmcsht
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\scopedcss\bundle\B2B Supply Web.styles.css
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\scopedcss\projectbundle\B2B Supply Web.bundle.scp.css
-C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\pb160nkpny-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\q74wjrma3i-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\n71pb54ycw-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\nlrt9h0igx-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -84,8 +83,6 @@ C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compress
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\hqk5z3m4yp-{0}-muycvpuwrr-muycvpuwrr.gz
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\07tphog3rt-{0}-87fc7y1x7t-87fc7y1x7t.gz
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\wmipslyeml-{0}-mlv21k5csn-mlv21k5csn.gz
-C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\t41fcqmg58-{0}-z2crpoomev-z2crpoomev.gz
-C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\5ree93v9sv-{0}-z2crpoomev-z2crpoomev.gz
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\staticwebassets.build.json
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\staticwebassets.development.json
@@ -96,3 +93,6 @@ C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\refint\B
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.pdb
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.genruntimeconfig.cache
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\ref\B2B Supply Web.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\pb160nkpny-{0}-p4zl11htfc-p4zl11htfc.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\t41fcqmg58-{0}-j3ufnrnft7-j3ufnrnft7.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\5ree93v9sv-{0}-j3ufnrnft7-j3ufnrnft7.gz

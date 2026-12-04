@@ -5,29 +5,83 @@
     ViewData["Title"] = "Pedidos de Compra";
     var userRole = HttpContextAccessor.HttpContext?.Session.GetString("UserRole") ?? "";
     var podeEmitir = userRole is "Comprador" or "Administrador";
+    var aprovados = Model.Count(p => p.Status == "Aprovado");
+    var aguardando = Model.Count(p => p.Status == "AguardandoAprovacao");
+    var valorTotal = Model.Sum(p => p.ValorTotal);
 }
 
-<div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+<div class="page-header">
     <div>
-        <h1 class="h4 mb-0">Pedidos de Compra</h1>
-        <small class="text-muted">Emissão, submissão e aprovação única com geração de compromisso financeiro.</small>
+        <h1 class="page-title">Pedidos de Compra</h1>
+        <p class="page-subtitle mb-0">Emissão, submissão e aprovação única com geração de compromisso financeiro.</p>
     </div>
     @if (podeEmitir)
     {
-        <a asp-action="Create" class="btn btn-primary">+ Emitir Novo Pedido</a>
+        <a asp-action="Create" class="btn btn-primary fw-semibold">
+            <i class="bi bi-plus-lg me-1"></i> Emitir Novo Pedido
+        </a>
     }
 </div>
 
 @if (!Model.Any())
 {
-    <div class="alert alert-info">Nenhum pedido encontrado (ou autentique-se para consultar).</div>
+    <div class="b2b-card">
+        <div class="empty-state">
+            <div class="empty-state-icon"><i class="bi bi-cart"></i></div>
+            <div class="fw-semibold text-dark mb-1">Nenhum pedido encontrado</div>
+            <div class="small mb-3">Nenhum pedido disponível no seu escopo (ou autentique-se para consultar).</div>
+            @if (podeEmitir)
+            {
+                <a asp-action="Create" class="btn btn-primary btn-sm">Emitir Primeiro Pedido</a>
+            }
+        </div>
+    </div>
 }
 else
 {
-    <div class="card shadow-sm border-0">
+    <div class="row g-3 mb-4">
+        <div class="col-sm-6 col-xl-3">
+            <div class="kpi-card">
+                <div class="kpi-icon bg-primary bg-opacity-10 text-primary"><i class="bi bi-receipt"></i></div>
+                <div>
+                    <div class="kpi-label">Total de Pedidos</div>
+                    <div class="kpi-value">@Model.Count</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6 col-xl-3">
+            <div class="kpi-card">
+                <div class="kpi-icon bg-warning bg-opacity-10 text-warning"><i class="bi bi-hourglass-split"></i></div>
+                <div>
+                    <div class="kpi-label">Aguardando Aprovação</div>
+                    <div class="kpi-value">@aguardando</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6 col-xl-3">
+            <div class="kpi-card">
+                <div class="kpi-icon bg-success bg-opacity-10 text-success"><i class="bi bi-check2-circle"></i></div>
+                <div>
+                    <div class="kpi-label">Aprovados</div>
+                    <div class="kpi-value text-success">@aprovados</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6 col-xl-3">
+            <div class="kpi-card">
+                <div class="kpi-icon bg-info bg-opacity-10 text-info"><i class="bi bi-currency-dollar"></i></div>
+                <div>
+                    <div class="kpi-label">Volume Total</div>
+                    <div class="kpi-value">R$ @valorTotal.ToString("N2")</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="b2b-card overflow-hidden">
         <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
-                <thead class="table-light">
+            <table class="table table-b2b mb-0">
+                <thead>
                     <tr>
                         <th>Número</th>
                         <th>Fornecedor</th>
@@ -43,21 +97,23 @@ else
                     {
                         var badge = p.Status switch
                         {
-                            "Aprovado" => "bg-success",
-                            "AguardandoAprovacao" => "bg-warning text-dark",
-                            "Rejeitado" => "bg-danger",
-                            "DevolvidoParaAjuste" => "bg-info text-dark",
-                            _ => "bg-secondary"
+                            "Aprovado" => "badge-soft-success",
+                            "AguardandoAprovacao" => "badge-soft-warning",
+                            "Rejeitado" => "badge-soft-danger",
+                            "DevolvidoParaAjuste" => "badge-soft-info",
+                            _ => "badge-soft-secondary"
                         };
                         <tr>
-                            <td><code>@p.NumeroPedido</code></td>
-                            <td>@p.Fornecedor</td>
-                            <td>@p.Comprador</td>
-                            <td>@p.CondicaoPagamento</td>
-                            <td><span class="badge @badge">@p.Status</span></td>
-                            <td class="text-end fw-semibold">R$ @p.ValorTotal.ToString("N2")</td>
+                            <td><span class="code-pill">@p.NumeroPedido</span></td>
+                            <td class="fw-medium text-dark">@p.Fornecedor</td>
+                            <td class="small text-muted">@p.Comprador</td>
+                            <td class="small text-muted">@p.CondicaoPagamento</td>
+                            <td><span class="badge-soft @badge">@p.Status</span></td>
+                            <td class="text-end fw-bold tabular-nums">R$ @p.ValorTotal.ToString("N2")</td>
                             <td class="text-end">
-                                <a asp-action="Details" asp-route-id="@p.Id" class="btn btn-outline-primary btn-sm">Detalhes</a>
+                                <a asp-action="Details" asp-route-id="@p.Id" class="btn btn-outline-primary btn-sm">
+                                    <i class="bi bi-eye me-1"></i> Detalhes
+                                </a>
                             </td>
                         </tr>
                     }

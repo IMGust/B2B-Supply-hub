@@ -4,33 +4,65 @@
 @{
     ViewData["Title"] = "Catálogo de Suprimentos";
     var isAuth = !string.IsNullOrEmpty(HttpContextAccessor.HttpContext?.Session.GetString("JwtToken"));
+    var categoriasCount = Model.Catalogo.Select(c => c.Categoria).Distinct().Count();
+    var municipiosCount = Model.FornecedoresQualificados.Select(f => f.Municipio).Where(m => !string.IsNullOrWhiteSpace(m)).Distinct().Count();
 }
 
-<div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+<div class="page-header">
     <div>
-        <h1 class="h4 mb-0 fw-semibold">Catálogo de Suprimentos</h1>
-        <small class="text-muted">Produtos ativos de fornecedores homologados</small>
+        <h1 class="page-title">Catálogo Público de Suprimentos</h1>
+        <p class="page-subtitle mb-0">Produtos ativos disponibilizados por fornecedores homologados na plataforma.</p>
     </div>
     @if (!isAuth)
     {
-        <a asp-action="Login" class="btn btn-primary btn-sm px-3">Acessar Sistema</a>
+        <a asp-action="Login" class="btn btn-primary px-3 fw-semibold">
+            <i class="bi bi-box-arrow-in-right me-1"></i> Acessar Sistema
+        </a>
     }
 </div>
 
 <div class="row g-3 mb-4">
-    <div class="col-sm-6 col-lg-3">
-        <div class="card shadow-sm border-0">
-            <div class="card-body">
-                <div class="text-muted small">Itens no Catálogo</div>
-                <div class="h3 mb-0 fw-bold">@Model.Catalogo.Count</div>
+    <div class="col-sm-6 col-xl-3">
+        <div class="kpi-card">
+            <div class="kpi-icon bg-primary bg-opacity-10 text-primary">
+                <i class="bi bi-box-seam"></i>
+            </div>
+            <div>
+                <div class="kpi-label">Itens no Catálogo</div>
+                <div class="kpi-value">@Model.Catalogo.Count</div>
             </div>
         </div>
     </div>
-    <div class="col-sm-6 col-lg-3">
-        <div class="card shadow-sm border-0">
-            <div class="card-body">
-                <div class="text-muted small">Fornecedores Homologados</div>
-                <div class="h3 mb-0 fw-bold text-success">@Model.FornecedoresQualificados.Count</div>
+    <div class="col-sm-6 col-xl-3">
+        <div class="kpi-card">
+            <div class="kpi-icon bg-success bg-opacity-10 text-success">
+                <i class="bi bi-building-check"></i>
+            </div>
+            <div>
+                <div class="kpi-label">Fornecedores Homologados</div>
+                <div class="kpi-value text-success">@Model.FornecedoresQualificados.Count</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-6 col-xl-3">
+        <div class="kpi-card">
+            <div class="kpi-icon bg-info bg-opacity-10 text-info">
+                <i class="bi bi-tags"></i>
+            </div>
+            <div>
+                <div class="kpi-label">Categorias Ativas</div>
+                <div class="kpi-value">@categoriasCount</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-sm-6 col-xl-3">
+        <div class="kpi-card">
+            <div class="kpi-icon bg-warning bg-opacity-10 text-warning">
+                <i class="bi bi-geo-alt"></i>
+            </div>
+            <div>
+                <div class="kpi-label">Municípios Atendidos</div>
+                <div class="kpi-value">@municipiosCount</div>
             </div>
         </div>
     </div>
@@ -38,27 +70,42 @@
 
 <div class="row g-4">
     <div class="col-lg-8">
-        <div class="card shadow-sm border-0">
-            <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center gap-2 py-3">
-                <h2 class="h6 mb-0 fw-semibold">Produtos Disponíveis</h2>
+        <div class="b2b-card h-100">
+            <div class="b2b-card-header d-flex flex-wrap justify-content-between align-items-center gap-2">
+                <div class="d-flex align-items-center gap-2">
+                    <i class="bi bi-list-ul text-primary"></i>
+                    <h2 class="h6 mb-0 fw-bold">Produtos Disponíveis</h2>
+                </div>
                 <form method="get" class="d-flex gap-2">
-                    <input type="text" name="busca" value="@Model.Busca" class="form-control form-control-sm" placeholder="Buscar produto ou SKU..." />
-                    <button type="submit" class="btn btn-outline-primary btn-sm">Filtrar</button>
+                    <div class="input-group input-group-sm" style="min-width: 240px;">
+                        <span class="input-group-text bg-white text-muted"><i class="bi bi-search"></i></span>
+                        <input type="text" name="busca" value="@Model.Busca" class="form-control" placeholder="Buscar produto ou SKU..." />
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-sm px-3">Filtrar</button>
+                    @if (!string.IsNullOrWhiteSpace(Model.Busca))
+                    {
+                        <a asp-action="Index" class="btn btn-outline-secondary btn-sm">Limpar</a>
+                    }
                 </form>
             </div>
-            <div class="card-body p-0">
+
+            <div class="p-0">
                 @if (!Model.Catalogo.Any())
                 {
-                    <div class="p-4 text-center text-muted">Nenhum item encontrado no catálogo.</div>
+                    <div class="empty-state">
+                        <div class="empty-state-icon"><i class="bi bi-inbox"></i></div>
+                        <div class="fw-semibold text-dark mb-1">Nenhum item encontrado</div>
+                        <div class="small">Tente ajustar o termo de busca ou aguarde novos produtos de fornecedores homologados.</div>
+                    </div>
                 }
                 else
                 {
                     <div class="table-responsive">
-                        <table class="table table-hover align-middle mb-0">
-                            <thead class="table-light">
+                        <table class="table table-b2b mb-0">
+                            <thead>
                                 <tr>
                                     <th>SKU</th>
-                                    <th>Produto</th>
+                                    <th>Produto &amp; Tags</th>
                                     <th>Fornecedor</th>
                                     <th>Município</th>
                                     <th class="text-end">Preço Unitário</th>
@@ -68,20 +115,25 @@
                                 @foreach (var item in Model.Catalogo)
                                 {
                                     <tr>
-                                        <td><code>@item.Sku</code></td>
+                                        <td><span class="code-pill">@item.Sku</span></td>
                                         <td>
-                                            <div class="fw-semibold">@item.Nome</div>
-                                            <div class="small text-muted">
-                                                @item.Categoria
+                                            <div class="fw-semibold text-dark">@item.Nome</div>
+                                            <div class="d-flex flex-wrap align-items-center gap-1 mt-1">
+                                                <span class="small text-muted">@item.Categoria</span>
                                                 @foreach (var tag in item.Tags)
                                                 {
-                                                    <span class="badge bg-light text-dark border ms-1">@tag</span>
+                                                    <span class="badge bg-light text-secondary border fw-normal">@tag</span>
                                                 }
                                             </div>
                                         </td>
-                                        <td>@item.Fornecedor</td>
-                                        <td>@(item.Municipio ?? "-")</td>
-                                        <td class="text-end fw-semibold">R$ @item.PrecoUnitario.ToString("N2") / @item.UnidadeMedida</td>
+                                        <td class="small fw-medium">@item.Fornecedor</td>
+                                        <td class="small text-muted">
+                                            <i class="bi bi-geo-alt me-1"></i>@(item.Municipio ?? "-")
+                                        </td>
+                                        <td class="text-end tabular-nums">
+                                            <span class="fw-bold text-dark">R$ @item.PrecoUnitario.ToString("N2")</span>
+                                            <span class="small text-muted">/ @item.UnidadeMedida</span>
+                                        </td>
                                     </tr>
                                 }
                             </tbody>
@@ -93,27 +145,41 @@
     </div>
 
     <div class="col-lg-4">
-        <div class="card shadow-sm border-0">
-            <div class="card-header bg-white py-3">
-                <h2 class="h6 mb-0 fw-semibold">Fornecedores Homologados</h2>
+        <div class="b2b-card h-100">
+            <div class="b2b-card-header d-flex align-items-center justify-content-between">
+                <div class="d-flex align-items-center gap-2">
+                    <i class="bi bi-patch-check-fill text-success"></i>
+                    <h2 class="h6 mb-0 fw-bold">Fornecedores Homologados</h2>
+                </div>
+                <span class="badge-soft badge-soft-success">@Model.FornecedoresQualificados.Count</span>
             </div>
-            <div class="card-body">
+            <div class="p-3">
                 @if (!Model.FornecedoresQualificados.Any())
                 {
-                    <p class="text-muted mb-0">Nenhum fornecedor homologado.</p>
+                    <div class="empty-state py-4">
+                        <div class="empty-state-icon"><i class="bi bi-building-slash"></i></div>
+                        <div class="small">Nenhum fornecedor homologado no momento.</div>
+                    </div>
                 }
                 else
                 {
-                    <div class="list-group list-group-flush">
+                    <div class="d-flex flex-column gap-2">
                         @foreach (var f in Model.FornecedoresQualificados)
                         {
-                            <div class="list-group-item px-0">
-                                <div class="d-flex justify-content-between align-items-start">
-                                    <div>
-                                        <div class="fw-semibold">@f.RazaoSocial</div>
-                                        <small class="text-muted">CNPJ: @f.Cnpj &bull; @f.Municipio/@f.Uf</small>
+                            <div class="p-3 rounded-3 border bg-light bg-opacity-50">
+                                <div class="d-flex justify-content-between align-items-start gap-2">
+                                    <div class="min-w-0">
+                                        <div class="fw-semibold text-dark text-truncate">@f.RazaoSocial</div>
+                                        <div class="small text-muted mt-1">
+                                            <span class="code-pill me-1">@f.Cnpj</span>
+                                        </div>
+                                        <div class="small text-muted mt-1">
+                                            <i class="bi bi-geo-alt me-1"></i>@f.Municipio/@f.Uf
+                                        </div>
                                     </div>
-                                    <span class="badge bg-success">Score @(f.Pontuacao ?? 0)</span>
+                                    <span class="badge-soft badge-soft-success flex-shrink-0">
+                                        <i class="bi bi-star-fill"></i> @(f.Pontuacao ?? 0)
+                                    </span>
                                 </div>
                             </div>
                         }

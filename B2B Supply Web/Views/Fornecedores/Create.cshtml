@@ -3,92 +3,114 @@
     ViewData["Title"] = "Novo Fornecedor";
 }
 
-<div class="d-flex justify-content-between align-items-center mb-3">
-    <h1 class="h4 mb-0">Cadastrar Fornecedor (Integração BrasilAPI)</h1>
-    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">Voltar</a>
+<div class="page-header">
+    <div>
+        <h1 class="page-title">Cadastrar Fornecedor</h1>
+        <p class="page-subtitle mb-0">Preenchimento automático e normalização de endereço via integração BrasilAPI.</p>
+    </div>
+    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">
+        <i class="bi bi-arrow-left me-1"></i> Voltar
+    </a>
 </div>
 
-<div id="apiFeedback" class="alert d-none" role="alert"></div>
+<div id="apiFeedback" class="alert d-none border-0 shadow-sm mb-3" role="alert"></div>
 
-<div class="card shadow-sm border-0">
-    <div class="card-body">
-        <form asp-action="Create" method="post" class="row g-3">
-            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="b2b-card p-4">
+    <form asp-action="Create" method="post" class="row g-3">
+        <div asp-validation-summary="ModelOnly" class="text-danger small"></div>
 
-            <div class="col-md-5">
-                <label asp-for="Cnpj" class="form-label">CNPJ</label>
-                <div class="input-group">
-                    <input asp-for="Cnpj" id="Cnpj" class="form-control" placeholder="Ex: 00000000000191" />
-                    <button type="button" id="btnBuscarCnpj" class="btn btn-outline-primary">Buscar CNPJ (BrasilAPI)</button>
-                </div>
-                <span asp-validation-for="Cnpj" class="text-danger small"></span>
+        <div class="col-12">
+            <div class="form-section-title">
+                <i class="bi bi-building me-1"></i> Dados Empresariais
             </div>
+        </div>
 
-            <div class="col-md-7">
-                <label asp-for="RazaoSocial" class="form-label">Razão Social</label>
-                <input asp-for="RazaoSocial" id="RazaoSocial" class="form-control" />
-                <span asp-validation-for="RazaoSocial" class="text-danger small"></span>
+        <div class="col-md-5">
+            <label asp-for="Cnpj" class="form-label small fw-semibold">CNPJ</label>
+            <div class="input-group">
+                <input asp-for="Cnpj" id="Cnpj" class="form-control" placeholder="Ex: 00000000000191" />
+                <button type="button" id="btnBuscarCnpj" class="btn btn-outline-primary">
+                    <i class="bi bi-search me-1"></i> Buscar CNPJ
+                </button>
             </div>
+            <span asp-validation-for="Cnpj" class="text-danger small"></span>
+        </div>
 
-            <div class="col-md-6">
-                <label asp-for="NomeFantasia" class="form-label">Nome Fantasia</label>
-                <input asp-for="NomeFantasia" id="NomeFantasia" class="form-control" />
-            </div>
+        <div class="col-md-7">
+            <label asp-for="RazaoSocial" class="form-label small fw-semibold">Razão Social</label>
+            <input asp-for="RazaoSocial" id="RazaoSocial" class="form-control" />
+            <span asp-validation-for="RazaoSocial" class="text-danger small"></span>
+        </div>
 
-            <div class="col-md-6">
-                <label asp-for="Cep" class="form-label">CEP</label>
-                <div class="input-group">
-                    <input asp-for="Cep" id="Cep" class="form-control" placeholder="Ex: 01310100" />
-                    <button type="button" id="btnBuscarCep" class="btn btn-outline-primary">Buscar CEP (BrasilAPI)</button>
-                </div>
-                <span asp-validation-for="Cep" class="text-danger small"></span>
-            </div>
+        <div class="col-md-6">
+            <label asp-for="NomeFantasia" class="form-label small fw-semibold">Nome Fantasia</label>
+            <input asp-for="NomeFantasia" id="NomeFantasia" class="form-control" />
+        </div>
 
-            <div class="col-md-6">
-                <label asp-for="Logradouro" class="form-label">Logradouro</label>
-                <input asp-for="Logradouro" id="Logradouro" class="form-control" />
-                <span asp-validation-for="Logradouro" class="text-danger small"></span>
+        <div class="col-12 mt-4">
+            <div class="form-section-title">
+                <i class="bi bi-geo-alt me-1"></i> Endereço &amp; Normalização (CEP)
             </div>
+        </div>
 
-            <div class="col-md-2">
-                <label asp-for="Numero" class="form-label">Número</label>
-                <input asp-for="Numero" id="Numero" class="form-control" />
-                <span asp-validation-for="Numero" class="text-danger small"></span>
+        <div class="col-md-4">
+            <label asp-for="Cep" class="form-label small fw-semibold">CEP</label>
+            <div class="input-group">
+                <input asp-for="Cep" id="Cep" class="form-control" placeholder="Ex: 01310100" />
+                <button type="button" id="btnBuscarCep" class="btn btn-outline-primary">
+                    <i class="bi bi-search me-1"></i> Buscar CEP
+                </button>
             </div>
+            <span asp-validation-for="Cep" class="text-danger small"></span>
+        </div>
 
-            <div class="col-md-4">
-                <label asp-for="Complemento" class="form-label">Complemento</label>
-                <input asp-for="Complemento" id="Complemento" class="form-control" />
-            </div>
+        <div class="col-md-6">
+            <label asp-for="Logradouro" class="form-label small fw-semibold">Logradouro</label>
+            <input asp-for="Logradouro" id="Logradouro" class="form-control" />
+            <span asp-validation-for="Logradouro" class="text-danger small"></span>
+        </div>
 
-            <div class="col-md-4">
-                <label asp-for="Bairro" class="form-label">Bairro</label>
-                <input asp-for="Bairro" id="Bairro" class="form-control" />
-                <span asp-validation-for="Bairro" class="text-danger small"></span>
-            </div>
+        <div class="col-md-2">
+            <label asp-for="Numero" class="form-label small fw-semibold">Número</label>
+            <input asp-for="Numero" id="Numero" class="form-control" />
+            <span asp-validation-for="Numero" class="text-danger small"></span>
+        </div>
 
-            <div class="col-md-4">
-                <label asp-for="MunicipioNome" class="form-label">Município</label>
-                <input asp-for="MunicipioNome" id="MunicipioNome" class="form-control" />
-                <span asp-validation-for="MunicipioNome" class="text-danger small"></span>
-            </div>
+        <div class="col-md-4">
+            <label asp-for="Complemento" class="form-label small fw-semibold">Complemento</label>
+            <input asp-for="Complemento" id="Complemento" class="form-control" />
+        </div>
 
-            <div class="col-md-2">
-                <label asp-for="Uf" class="form-label">UF</label>
-                <input asp-for="Uf" id="Uf" class="form-control" maxlength="2" />
-                <span asp-validation-for="Uf" class="text-danger small"></span>
-            </div>
+        <div class="col-md-3">
+            <label asp-for="Bairro" class="form-label small fw-semibold">Bairro</label>
+            <input asp-for="Bairro" id="Bairro" class="form-control" />
+            <span asp-validation-for="Bairro" class="text-danger small"></span>
+        </div>
 
-            <div class="col-md-2">
-                <label asp-for="CodigoIbge" class="form-label">IBGE</label>
-                <input asp-for="CodigoIbge" id="CodigoIbge" class="form-control" />
-            </div>
+        <div class="col-md-3">
+            <label asp-for="MunicipioNome" class="form-label small fw-semibold">Município</label>
+            <input asp-for="MunicipioNome" id="MunicipioNome" class="form-control" />
+            <span asp-validation-for="MunicipioNome" class="text-danger small"></span>
+        </div>
 
-            <div class="col-12 d-flex justify-content-end gap-2">
-                <button type="submit" class="btn btn-success">Salvar Fornecedor</button>
-            </div>
-        </form>
-    </div>
+        <div class="col-md-1">
+            <label asp-for="Uf" class="form-label small fw-semibold">UF</label>
+            <input asp-for="Uf" id="Uf" class="form-control" maxlength="2" />
+            <span asp-validation-for="Uf" class="text-danger small"></span>
+        </div>
+
+        <div class="col-md-1">
+            <label asp-for="CodigoIbge" class="form-label small fw-semibold">IBGE</label>
+            <input asp-for="CodigoIbge" id="CodigoIbge" class="form-control" />
+        </div>
+
+        <div class="col-12 d-flex justify-content-end gap-2 pt-3 border-top mt-4">
+            <a asp-action="Index" class="btn btn-light border">Cancelar</a>
+            <button type="submit" class="btn btn-success fw-semibold px-4">
+                <i class="bi bi-check-lg me-1"></i> Salvar Fornecedor
+            </button>
+        </div>
+    </form>
 </div>
 
 @section Scripts {
@@ -96,7 +118,7 @@
     <script>
         function showFeedback(type, msg) {
             const el = document.getElementById('apiFeedback');
-            el.className = 'alert alert-' + type;
+            el.className = 'alert alert-' + type + ' border-0 shadow-sm mb-3';
             el.textContent = msg;
             el.classList.remove('d-none');
         }

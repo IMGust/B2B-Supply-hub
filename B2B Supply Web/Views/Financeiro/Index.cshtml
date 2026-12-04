@@ -1,54 +1,100 @@
 @model List<B2B_Supply_Web.Models.CompromissoFinanceiroVm>
 @{
     ViewData["Title"] = "Compromissos Financeiros";
+    var totalGeral = Model.Sum(c => c.ValorTotal);
+    var totalParcelas = Model.Sum(c => c.Parcelas.Count);
 }
 
-<h1 class="h4 mb-3">Compromissos Financeiros</h1>
+<div class="page-header">
+    <div>
+        <h1 class="page-title">Compromissos Financeiros</h1>
+        <p class="page-subtitle mb-0">Títulos e parcelas gerados automaticamente após aprovação de pedidos.</p>
+    </div>
+</div>
 
 @if (!Model.Any())
 {
-    <div class="alert alert-info">Nenhum compromisso financeiro gerado ainda. Aprove um pedido para gerar o compromisso automaticamente.</div>
+    <div class="b2b-card">
+        <div class="empty-state">
+            <div class="empty-state-icon"><i class="bi bi-wallet2"></i></div>
+            <div class="fw-semibold text-dark mb-1">Nenhum compromisso financeiro gerado</div>
+            <div class="small">Aprove um pedido de compra para gerar o compromisso e o cronograma de parcelas automaticamente.</div>
+        </div>
+    </div>
 }
 else
 {
+    <div class="row g-3 mb-4">
+        <div class="col-sm-4">
+            <div class="kpi-card">
+                <div class="kpi-icon bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-text"></i></div>
+                <div>
+                    <div class="kpi-label">Compromissos</div>
+                    <div class="kpi-value">@Model.Count</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-4">
+            <div class="kpi-card">
+                <div class="kpi-icon bg-info bg-opacity-10 text-info"><i class="bi bi-calendar-check"></i></div>
+                <div>
+                    <div class="kpi-label">Total de Parcelas</div>
+                    <div class="kpi-value">@totalParcelas</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-4">
+            <div class="kpi-card">
+                <div class="kpi-icon bg-success bg-opacity-10 text-success"><i class="bi bi-cash-stack"></i></div>
+                <div>
+                    <div class="kpi-label">Valor Comprometido</div>
+                    <div class="kpi-value text-success">R$ @totalGeral.ToString("N2")</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <div class="row g-3">
         @foreach (var c in Model)
         {
             <div class="col-12">
-                <div class="card shadow-sm border-0">
-                    <div class="card-header bg-white d-flex flex-wrap justify-content-between align-items-center">
-                        <div>
-                            <strong>Pedido <code>@c.NumeroPedido</code></strong> &mdash; @c.Fornecedor (CNPJ @c.FornecedorCnpj)
+                <div class="b2b-card overflow-hidden">
+                    <div class="b2b-card-header d-flex flex-wrap justify-content-between align-items-center gap-2">
+                        <div class="d-flex flex-wrap align-items-center gap-2">
+                            <span class="fw-bold text-dark">Pedido <span class="code-pill">@c.NumeroPedido</span></span>
+                            <span class="text-muted small">&mdash; @c.Fornecedor (CNPJ <span class="code-pill">@c.FornecedorCnpj</span>)</span>
                         </div>
-                        <div class="d-flex align-items-center gap-2">
-                            <span class="badge bg-success">@c.Status</span>
-                            <span class="fw-bold">R$ @c.ValorTotal.ToString("N2")</span>
+                        <div class="d-flex align-items-center gap-3">
+                            <span class="badge-soft badge-soft-success">@c.Status</span>
+                            <span class="fw-bold fs-6 text-dark tabular-nums">R$ @c.ValorTotal.ToString("N2")</span>
                         </div>
                     </div>
-                    <div class="card-body p-0">
-                        <div class="table-responsive">
-                            <table class="table table-sm mb-0">
-                                <thead class="table-light">
+                    <div class="table-responsive">
+                        <table class="table table-b2b mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Parcela</th>
+                                    <th>Vencimento</th>
+                                    <th class="text-end">Valor</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var p in c.Parcelas)
+                                {
                                     <tr>
-                                        <th>Parcela</th>
-                                        <th>Vencimento</th>
-                                        <th class="text-end">Valor</th>
-                                        <th>Status</th>
+                                        <td class="fw-semibold">#@p.NumeroParcela</td>
+                                        <td class="tabular-nums">@p.DataVencimento.ToString("dd/MM/yyyy")</td>
+                                        <td class="text-end fw-semibold tabular-nums">R$ @p.Valor.ToString("N2")</td>
+                                        <td>
+                                            <span class="badge-soft @(p.Paga ? "badge-soft-success" : "badge-soft-warning")">
+                                                @(p.Paga ? "Paga" : "Em Aberto")
+                                            </span>
+                                        </td>
                                     </tr>
-                                </thead>
-                                <tbody>
-                                    @foreach (var p in c.Parcelas)
-                                    {
-                                        <tr>
-                                            <td>#@p.NumeroParcela</td>
-                                            <td>@p.DataVencimento.ToString("dd/MM/yyyy")</td>
-                                            <td class="text-end">R$ @p.Valor.ToString("N2")</td>
-                                            <td>@(p.Paga ? "Paga" : "Em Aberto")</td>
-                                        </tr>
-                                    }
-                                </tbody>
-                            </table>
-                        </div>
+                                }
+                            </tbody>
+                        </table>
                     </div>
                 </div>
             </div>

@@ -1,23 +1,40 @@
 @model List<B2B_Supply_Web.Models.LogIntegracaoVm>
 @{
     ViewData["Title"] = "Logs da Integração BrasilAPI";
+    var sucessos = Model.Count(l => l.Sucesso);
+    var falhas = Model.Count(l => !l.Sucesso);
 }
 
-<h1 class="h4 mb-3">Auditoria de Integração Externa (BrasilAPI)</h1>
+<div class="page-header">
+    <div>
+        <h1 class="page-title">Auditoria de Integração BrasilAPI</h1>
+        <p class="page-subtitle mb-0">Histórico de consultas de CNPJ e CEP com rastreamento de status HTTP.</p>
+    </div>
+    <div class="d-flex gap-2">
+        <span class="badge-soft badge-soft-success"><i class="bi bi-check-circle-fill"></i> @sucessos Sucesso(s)</span>
+        <span class="badge-soft badge-soft-danger"><i class="bi bi-x-circle-fill"></i> @falhas Falha(s)</span>
+    </div>
+</div>
 
 @if (!Model.Any())
 {
-    <div class="alert alert-info">Nenhum registro de consulta externa encontrado ainda.</div>
+    <div class="b2b-card">
+        <div class="empty-state">
+            <div class="empty-state-icon"><i class="bi bi-activity"></i></div>
+            <div class="fw-semibold text-dark mb-1">Nenhum registro encontrado</div>
+            <div class="small">As consultas realizadas à BrasilAPI aparecerão aqui automaticamente.</div>
+        </div>
+    </div>
 }
 else
 {
-    <div class="card shadow-sm border-0">
+    <div class="b2b-card overflow-hidden">
         <div class="table-responsive">
-            <table class="table table-sm table-hover align-middle mb-0">
-                <thead class="table-light">
+            <table class="table table-b2b mb-0">
+                <thead>
                     <tr>
                         <th>Data (UTC)</th>
-                        <th>Chave</th>
+                        <th>Chave Consultada</th>
                         <th>Status HTTP</th>
                         <th>Resultado</th>
                         <th>Resumo / Erro Tratado</th>
@@ -27,11 +44,24 @@ else
                     @foreach (var log in Model)
                     {
                         <tr>
-                            <td class="small">@log.ConsultadoEm.ToString("dd/MM/yyyy HH:mm:ss")</td>
-                            <td><code>@log.ChaveConsulta</code></td>
-                            <td><span class="badge @(log.Sucesso ? "bg-success" : "bg-danger")">@log.CodigoStatusHttp</span></td>
-                            <td>@(log.Sucesso ? "Sucesso" : "Falha Tratada")</td>
-                            <td class="small">@(log.Sucesso ? log.PayloadResumo : log.MensagemErro)</td>
+                            <td class="small text-muted tabular-nums">@log.ConsultadoEm.ToString("dd/MM/yyyy HH:mm:ss")</td>
+                            <td><span class="code-pill">@log.ChaveConsulta</span></td>
+                            <td>
+                                <span class="badge-soft @(log.Sucesso ? "badge-soft-success" : "badge-soft-danger")">
+                                    HTTP @log.CodigoStatusHttp
+                                </span>
+                            </td>
+                            <td class="small fw-semibold">
+                                @if (log.Sucesso)
+                                {
+                                    <span class="text-success"><i class="bi bi-check2 me-1"></i>Sucesso</span>
+                                }
+                                else
+                                {
+                                    <span class="text-danger"><i class="bi bi-exclamation-circle me-1"></i>Falha Tratada</span>
+                                }
+                            </td>
+                            <td class="small text-muted">@(log.Sucesso ? log.PayloadResumo : log.MensagemErro)</td>
                         </tr>
                     }
                 </tbody>
