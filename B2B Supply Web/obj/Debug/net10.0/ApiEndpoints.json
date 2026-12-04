@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 [
   {
     "ContainingType": "B2B_Supply_API.Controllers.AuthController",
@@ -425,3 +426,6 @@
     "EndpointName": "GetWeatherForecast"
   }
 ]
+=======
+[]
+>>>>>>> 26d1fc29e1faf198d298efcc6c339cda42948851

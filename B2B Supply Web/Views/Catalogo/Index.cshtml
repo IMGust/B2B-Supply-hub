@@ -1,26 +1,67 @@
 @model List<B2B_Supply_Web.Models.ItemCatalogoAdminVm>
 @{
     ViewData["Title"] = "Produtos do Catálogo";
+    var ativos = Model.Count(i => i.Ativo);
+    var qualificados = Model.Count(i => i.FornecedorStatus == "Qualificado");
 }
 
-<div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+<div class="page-header">
     <div>
-        <h1 class="h4 mb-0">Produtos do Catálogo por Fornecedor</h1>
-        <small class="text-muted">Os produtos ficam disponíveis no catálogo público e para pedidos após a qualificação do fornecedor.</small>
+        <h1 class="page-title">Produtos do Catálogo</h1>
+        <p class="page-subtitle mb-0">Os produtos ficam visíveis no catálogo público e para pedidos após a qualificação do fornecedor.</p>
     </div>
-    <a asp-action="Create" class="btn btn-primary">+ Cadastrar Produto</a>
+    <a asp-action="Create" class="btn btn-primary fw-semibold">
+        <i class="bi bi-plus-lg me-1"></i> Cadastrar Produto
+    </a>
 </div>
 
 @if (!Model.Any())
 {
-    <div class="alert alert-info">Nenhum produto cadastrado no catálogo para o seu escopo.</div>
+    <div class="b2b-card">
+        <div class="empty-state">
+            <div class="empty-state-icon"><i class="bi bi-box-seam"></i></div>
+            <div class="fw-semibold text-dark mb-1">Nenhum produto cadastrado</div>
+            <div class="small mb-3">Nenhum produto encontrado no catálogo para o seu escopo atual.</div>
+            <a asp-action="Create" class="btn btn-primary btn-sm">Cadastrar Primeiro Produto</a>
+        </div>
+    </div>
 }
 else
 {
-    <div class="card shadow-sm border-0">
+    <div class="row g-3 mb-4">
+        <div class="col-sm-4">
+            <div class="kpi-card">
+                <div class="kpi-icon bg-primary bg-opacity-10 text-primary"><i class="bi bi-box-seam"></i></div>
+                <div>
+                    <div class="kpi-label">Total de Produtos</div>
+                    <div class="kpi-value">@Model.Count</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-4">
+            <div class="kpi-card">
+                <div class="kpi-icon bg-success bg-opacity-10 text-success"><i class="bi bi-check-circle"></i></div>
+                <div>
+                    <div class="kpi-label">Produtos Ativos</div>
+                    <div class="kpi-value text-success">@ativos</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-4">
+            <div class="kpi-card">
+                <div class="kpi-icon bg-info bg-opacity-10 text-info"><i class="bi bi-patch-check"></i></div>
+                <div>
+                    <div class="kpi-label">De Fornecedor Qualificado</div>
+                    <div class="kpi-value">@qualificados</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="b2b-card overflow-hidden">
         <div class="table-responsive">
-            <table class="table table-hover align-middle mb-0">
-                <thead class="table-light">
+            <table class="table table-b2b mb-0">
+                <thead>
                     <tr>
                         <th>SKU</th>
                         <th>Produto</th>
@@ -35,18 +76,21 @@ else
                     @foreach (var item in Model)
                     {
                         <tr>
-                            <td><code>@item.Sku</code></td>
-                            <td class="fw-semibold">@item.Nome</td>
-                            <td>@item.Categoria</td>
-                            <td>@item.Fornecedor</td>
+                            <td><span class="code-pill">@item.Sku</span></td>
+                            <td class="fw-semibold text-dark">@item.Nome</td>
+                            <td class="small text-muted">@item.Categoria</td>
+                            <td class="small fw-medium">@item.Fornecedor</td>
                             <td>
-                                <span class="badge @(item.FornecedorStatus == "Qualificado" ? "bg-success" : "bg-warning text-dark")">
+                                <span class="badge-soft @(item.FornecedorStatus == "Qualificado" ? "badge-soft-success" : "badge-soft-warning")">
                                     @item.FornecedorStatus
                                 </span>
                             </td>
-                            <td class="text-end">R$ @item.PrecoUnitario.ToString("N2") / @item.UnidadeMedida</td>
+                            <td class="text-end tabular-nums">
+                                <span class="fw-bold">R$ @item.PrecoUnitario.ToString("N2")</span>
+                                <span class="small text-muted">/ @item.UnidadeMedida</span>
+                            </td>
                             <td>
-                                <span class="badge @(item.Ativo ? "bg-primary" : "bg-secondary")">
+                                <span class="badge-soft @(item.Ativo ? "badge-soft-info" : "badge-soft-secondary")">
                                     @(item.Ativo ? "Ativo" : "Inativo")
                                 </span>
                             </td>

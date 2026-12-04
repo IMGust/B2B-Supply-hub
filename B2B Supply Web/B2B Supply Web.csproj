@@ -8,7 +8,11 @@
   </PropertyGroup>
 
   <ItemGroup>
+<<<<<<< HEAD
     <ProjectReference Include="..\B2B Supply API\B2B Supply API.csproj" />
+=======
+    <ProjectReference Include="..\B2B Supply API\B2B Supply API.csproj" ReferenceOutputAssembly="false" />
+>>>>>>> 26d1fc29e1faf198d298efcc6c339cda42948851
   </ItemGroup>
 
 </Project>

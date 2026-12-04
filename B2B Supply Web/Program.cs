@@ -13,6 +13,7 @@ builder.Services.AddSession(options =>
 });
 
 var apiBaseUrl = builder.Configuration["ApiSettings:BaseUrl"] ?? "http://localhost:5159/";
+builder.Services.AddHostedService<ApiLauncherHostedService>();
 builder.Services.AddHttpClient<B2BApiClient>(client =>
 {
     client.BaseAddress = new Uri(apiBaseUrl);
@@ -25,9 +26,9 @@ if (!app.Environment.IsDevelopment())
 {
     app.UseExceptionHandler("/Home/Error");
     app.UseHsts();
+    app.UseHttpsRedirection();
 }
 
-app.UseHttpsRedirection();
 app.UseRouting();
 app.UseSession();
 app.UseAuthorization();

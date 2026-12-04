@@ -1,48 +1,7 @@
-/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
-for details on configuring this project to bundle and minify static web assets. */
-
-a.navbar-brand[b-o8ojkgb4l3] {
-  white-space: normal;
-  text-align: center;
-  word-break: break-all;
-}
-
-a[b-o8ojkgb4l3] {
-  color: #0077cc;
-}
-
-.btn-primary[b-o8ojkgb4l3] {
-  color: #fff;
-  background-color: #1b6ec2;
-  border-color: #1861ac;
-}
-
-.nav-pills .nav-link.active[b-o8ojkgb4l3], .nav-pills .show > .nav-link[b-o8ojkgb4l3] {
-  color: #fff;
-  background-color: #1b6ec2;
-  border-color: #1861ac;
-}
-
-.border-top[b-o8ojkgb4l3] {
-  border-top: 1px solid #e5e5e5;
-}
-.border-bottom[b-o8ojkgb4l3] {
-  border-bottom: 1px solid #e5e5e5;
-}
-
-.box-shadow[b-o8ojkgb4l3] {
-  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
-}
-
-button.accept-policy[b-o8ojkgb4l3] {
-  font-size: 1rem;
-  line-height: inherit;
-}
-
-.footer[b-o8ojkgb4l3] {
-  position: absolute;
-  bottom: 0;
-  width: 100%;
-  white-space: nowrap;
-  line-height: 60px;
+/* Layout-specific scoped styles (kept minimal; main design system lives in wwwroot/css/site.css) */
+.app-footer[b-o8ojkgb4l3] {
+  border-top: 1px solid #e2e8f0;
+  background-color: #ffffff;
+  color: #64748b;
+  font-size: 0.82rem;
 }
