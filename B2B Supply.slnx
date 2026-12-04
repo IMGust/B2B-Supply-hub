@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="B2B Supply API/B2B Supply API.csproj" />
+  <Project Path="B2B Supply Web/B2B Supply Web.csproj" />
 </Solution>

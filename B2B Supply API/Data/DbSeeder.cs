@@ -49,7 +49,7 @@ public static class DbSeeder
             admin = new Administrador
             {
                 Id = Guid.Parse("22222222-2222-2222-2222-222222222201"),
-                Nome = "Ana Administradora",
+                Nome = "Ana",
                 Email = "admin@b2bsupply.local",
                 NivelAcesso = "Full"
             };
@@ -67,7 +67,7 @@ public static class DbSeeder
             comprador = new Comprador
             {
                 Id = Guid.Parse("22222222-2222-2222-2222-222222222202"),
-                Nome = "Carlos Comprador",
+                Nome = "Carlos",
                 Email = "comprador@b2bsupply.local",
                 Departamento = "Suprimentos Industriais"
             };
@@ -85,7 +85,7 @@ public static class DbSeeder
             aprovadorSenior = new Aprovador
             {
                 Id = Guid.Parse("22222222-2222-2222-2222-222222222203"),
-                Nome = "Mariana Aprovadora",
+                Nome = "Mariana",
                 Email = "aprovador@b2bsupply.local",
                 Cargo = "Gerente Financeiro",
                 LimiteAlcada = 50000.00m
@@ -104,7 +104,7 @@ public static class DbSeeder
             aprovadorJunior = new Aprovador
             {
                 Id = Guid.Parse("22222222-2222-2222-2222-222222222204"),
-                Nome = "Lucas Alçada Baixa",
+                Nome = "Lucas",
                 Email = "aprovador.junior@b2bsupply.local",
                 Cargo = "Analista de Compras",
                 LimiteAlcada = 1000.00m
@@ -217,35 +217,35 @@ public static class DbSeeder
         }
 
         // 4. Categorias e Tags
-        var catMat = await context.CategoriasItem.FirstOrDefaultAsync(c => c.Codigo == "MAT-IND");
+        var catMat = await context.CategoriasItem.FirstOrDefaultAsync(c => c.Codigo == "PROD");
         if (catMat is null)
         {
             catMat = new CategoriaItem
             {
                 Id = Guid.Parse("77777777-7777-7777-7777-777777777701"),
-                Codigo = "MAT-IND",
-                Nome = "Materiais Industriais"
+                Codigo = "PROD",
+                Nome = "Produto"
             };
             context.CategoriasItem.Add(catMat);
         }
 
-        var catEpi = await context.CategoriasItem.FirstOrDefaultAsync(c => c.Codigo == "EPI");
+        var catEpi = await context.CategoriasItem.FirstOrDefaultAsync(c => c.Codigo == "SERV");
         if (catEpi is null)
         {
             catEpi = new CategoriaItem
             {
                 Id = Guid.Parse("77777777-7777-7777-7777-777777777702"),
-                Codigo = "EPI",
-                Nome = "Equipamentos de Proteção Individual"
+                Codigo = "SERV",
+                Nome = "Serviço"
             };
             context.CategoriasItem.Add(catEpi);
         }
 
-        var tagIso = await context.TagsItem.FirstOrDefaultAsync(t => t.Nome == "Certificado ISO");
-        if (tagIso is null)
+        var tagEnc = await context.TagsItem.FirstOrDefaultAsync(t => t.Nome == "Encomendar");
+        if (tagEnc is null)
         {
-            tagIso = new TagItem { Id = Guid.Parse("88888888-8888-8888-8888-888888888801"), Nome = "Certificado ISO" };
-            context.TagsItem.Add(tagIso);
+            tagEnc = new TagItem { Id = Guid.Parse("88888888-8888-8888-8888-888888888801"), Nome = "Encomendar" };
+            context.TagsItem.Add(tagEnc);
         }
 
         var tagPronta = await context.TagsItem.FirstOrDefaultAsync(t => t.Nome == "Pronta Entrega");
@@ -269,7 +269,7 @@ public static class DbSeeder
                 Nome = "Válvula Hidráulica de Alta Pressão 2\"",
                 UnidadeMedida = "UN"
             };
-            item1.Tags.Add(new ItemCatalogoTag { ItemCatalogoId = item1.Id, TagItemId = tagIso.Id });
+            item1.Tags.Add(new ItemCatalogoTag { ItemCatalogoId = item1.Id, TagItemId = tagEnc.Id });
             item1.Tags.Add(new ItemCatalogoTag { ItemCatalogoId = item1.Id, TagItemId = tagPronta.Id });
 
             var item2 = new ItemCatalogo(185.50m)
@@ -292,7 +292,7 @@ public static class DbSeeder
                 Nome = "Bomba Centrífuga Monofásica 1.5 CV",
                 UnidadeMedida = "UN"
             };
-            item3.Tags.Add(new ItemCatalogoTag { ItemCatalogoId = item3.Id, TagItemId = tagIso.Id });
+            item3.Tags.Add(new ItemCatalogoTag { ItemCatalogoId = item3.Id, TagItemId = tagEnc.Id });
 
             context.ItensCatalogo.AddRange(item1, item2, item3);
             await context.SaveChangesAsync();

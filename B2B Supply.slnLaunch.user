@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "B2B Supply",
+    "Projects": [
+      {
+        "Path": "B2B Supply API\\B2B Supply API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "B2B Supply Web\\B2B Supply Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

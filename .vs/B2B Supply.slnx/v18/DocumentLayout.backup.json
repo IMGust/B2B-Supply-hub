@@ -1,12 +1,71 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\parti\\source\\repos\\B2B Supply\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\gdwas\\OneDrive\\\u00C1rea de Trabalho\\B2B Supply hub\\B2B-Supply-hub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFC2F12-1EBF-C578-8FA0-DE3722BF06C8}|B2B Supply API\\B2B Supply API.csproj|c:\\users\\gdwas\\onedrive\\\u00E1rea de trabalho\\b2b supply hub\\b2b-supply-hub\\b2b supply api\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFC2F12-1EBF-C578-8FA0-DE3722BF06C8}|B2B Supply API\\B2B Supply API.csproj|solutionrelative:b2b supply api\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFC2F12-1EBF-C578-8FA0-DE3722BF06C8}|B2B Supply API\\B2B Supply API.csproj|c:\\users\\gdwas\\onedrive\\\u00E1rea de trabalho\\b2b supply hub\\b2b-supply-hub\\b2b supply api\\models\\usuarios\\fornecedorusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFC2F12-1EBF-C578-8FA0-DE3722BF06C8}|B2B Supply API\\B2B Supply API.csproj|solutionrelative:b2b supply api\\models\\usuarios\\fornecedorusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFC2F12-1EBF-C578-8FA0-DE3722BF06C8}|B2B Supply API\\B2B Supply API.csproj|c:\\users\\gdwas\\onedrive\\\u00E1rea de trabalho\\b2b supply hub\\b2b-supply-hub\\b2b supply api\\models\\usuarios\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFC2F12-1EBF-C578-8FA0-DE3722BF06C8}|B2B Supply API\\B2B Supply API.csproj|solutionrelative:b2b supply api\\models\\usuarios\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FornecedorUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\gdwas\\OneDrive\\\u00C1rea de Trabalho\\B2B Supply hub\\B2B-Supply-hub\\B2B Supply API\\Models\\Usuarios\\FornecedorUsuario.cs",
+              "RelativeDocumentMoniker": "B2B Supply API\\Models\\Usuarios\\FornecedorUsuario.cs",
+              "ToolTip": "C:\\Users\\gdwas\\OneDrive\\\u00C1rea de Trabalho\\B2B Supply hub\\B2B-Supply-hub\\B2B Supply API\\Models\\Usuarios\\FornecedorUsuario.cs",
+              "RelativeToolTip": "B2B Supply API\\Models\\Usuarios\\FornecedorUsuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T11:46:09.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\gdwas\\OneDrive\\\u00C1rea de Trabalho\\B2B Supply hub\\B2B-Supply-hub\\B2B Supply API\\Models\\Usuarios\\Usuario.cs",
+              "RelativeDocumentMoniker": "B2B Supply API\\Models\\Usuarios\\Usuario.cs",
+              "ToolTip": "C:\\Users\\gdwas\\OneDrive\\\u00C1rea de Trabalho\\B2B Supply hub\\B2B-Supply-hub\\B2B Supply API\\Models\\Usuarios\\Usuario.cs",
+              "RelativeToolTip": "B2B Supply API\\Models\\Usuarios\\Usuario.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwBUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T11:45:54.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\gdwas\\OneDrive\\\u00C1rea de Trabalho\\B2B Supply hub\\B2B-Supply-hub\\B2B Supply API\\Data\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "B2B Supply API\\Data\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\gdwas\\OneDrive\\\u00C1rea de Trabalho\\B2B Supply hub\\B2B-Supply-hub\\B2B Supply API\\Data\\DbSeeder.cs",
+              "RelativeToolTip": "B2B Supply API\\Data\\DbSeeder.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAIEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T11:37:47.267Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

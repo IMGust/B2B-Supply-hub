@@ -96,3 +96,203 @@ C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\refint\B
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.pdb
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.genruntimeconfig.cache
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\ref\B2B Supply Web.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\appsettings.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.staticwebassets.runtime.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.staticwebassets.endpoints.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.exe
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.deps.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.runtimeconfig.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\B2B Supply Web.pdb
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.AssemblyInfoInputs.cache
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.AssemblyInfo.cs
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.csproj.CoreCompileInputs.cache
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.RazorAssemblyInfo.cache
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.RazorAssemblyInfo.cs
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.sourcelink.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\scopedcss\bundle\B2B Supply Web.styles.css
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\scopedcss\projectbundle\B2B Supply Web.bundle.scp.css
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\pb160nkpny-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\q74wjrma3i-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\n71pb54ycw-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\nlrt9h0igx-{0}-t1cqhe9u97-t1cqhe9u97.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\wab8ee4dof-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\zgx25a3sib-{0}-sejl45xvog-sejl45xvog.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\9g82v6d91w-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\gws1u1ndo9-{0}-xvp3kq03qx-xvp3kq03qx.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\pd077hr3fr-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\tj2inmr7vq-{0}-22vffe00uq-22vffe00uq.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\xx01l1k2f1-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\3elmlnajcp-{0}-qesaa3a1fm-qesaa3a1fm.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\oacx4i2evm-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\qo3bhk2g32-{0}-tmc1g35s3z-tmc1g35s3z.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\aqh4efdnkk-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\11kn2zrs2f-{0}-rxsg74s51o-rxsg74s51o.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\7dt78auz7n-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\ng013rjzqc-{0}-q9ht133ko3-q9ht133ko3.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\4g7bjpm6jt-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\bks2q2f52o-{0}-gye83jo8yx-gye83jo8yx.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\9dkyys2709-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\8rdysrk5jb-{0}-wl58j5mj3v-wl58j5mj3v.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\aa9oqqrw2t-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\xxsnkrhsxs-{0}-d4r6k3f320-d4r6k3f320.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\mvezfhpd6p-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\10yvg2y1bi-{0}-keugtjm085-keugtjm085.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\e2httfgq5y-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\ftnlzzqbgr-{0}-zub09dkrxp-zub09dkrxp.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\l10kbl9y6z-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\l7gvds0faf-{0}-43atpzeawx-43atpzeawx.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\ey528xyugs-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\1ad7lzsyv5-{0}-ynyaa8k90p-ynyaa8k90p.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\twemj6f11j-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\lvczidl7sa-{0}-c63t5i9ira-c63t5i9ira.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\aeqcspyqhj-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\pc47fqxqnz-{0}-4094rpi4f9-4094rpi4f9.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\bcs5mb8fbz-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\gpkk1z642a-{0}-hd3gran6i8-hd3gran6i8.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\xnu1od46mm-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\2rfzmcpgqp-{0}-ltid2c489k-ltid2c489k.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\094d31kif3-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\w4vcjpaty6-{0}-8vyfqsqgz1-8vyfqsqgz1.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\gruvsbt7bn-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\84ngpj56mu-{0}-u9q1upor1n-u9q1upor1n.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\l59isbbdwz-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\8y9iua3far-{0}-4d85u1mtcx-4d85u1mtcx.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\2qi31r8b78-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\0u16525090-{0}-03hjc8e09r-03hjc8e09r.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\p01yedlcen-{0}-48y08845bh-48y08845bh.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\2l9nmibn2d-{0}-356vix0kms-356vix0kms.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\o16e249xtv-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\l8jbf5y1d5-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\l2togq87ts-{0}-worgj0nhwm-worgj0nhwm.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\f0awvaqdj4-{0}-gk0pw8i4co-gk0pw8i4co.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\whcyjv0628-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\ed1n2u4611-{0}-d6nrnj6jjx-d6nrnj6jjx.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\iyjysqyrmx-{0}-m9qm4tazc0-m9qm4tazc0.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\gukp443ezj-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\j1tbz54lj3-{0}-jjsuc0puko-jjsuc0puko.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\hqk5z3m4yp-{0}-9vr69e8ynj-9vr69e8ynj.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\07tphog3rt-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\wmipslyeml-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\t41fcqmg58-{0}-z2crpoomev-z2crpoomev.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\compressed\5ree93v9sv-{0}-z2crpoomev-z2crpoomev.gz
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\refint\B2B Supply Web.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.pdb
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.genruntimeconfig.cache
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\ref\B2B Supply Web.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supp.B609444A.Up2Date
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\B2B Supply API.deps.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\B2B Supply API.runtimeconfig.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\Microsoft.Build.Locator.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\Microsoft.IO.Redist.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\Newtonsoft.Json.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.Buffers.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.Collections.Immutable.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.CommandLine.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.Memory.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.Numerics.Vectors.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.Threading.Tasks.Extensions.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\cs\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\de\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\es\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\fr\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\it\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\ja\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\ko\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\pl\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\pt-BR\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\ru\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\tr\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\zh-Hans\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\zh-Hant\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\Microsoft.Build.Locator.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll.config
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\Newtonsoft.Json.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\System.Collections.Immutable.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\System.CommandLine.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\cs\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\de\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\es\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\fr\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\it\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\ja\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\ko\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\pl\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\pt-BR\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\ru\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\tr\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\zh-Hans\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\zh-Hant\System.CommandLine.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\B2B Supply API.staticwebassets.endpoints.json
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\B2B Supply API.exe
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\B2B Supply API.dll
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\bin\Debug\net10.0\B2B Supply API.pdb
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.csproj.AssemblyReference.cache
+C:\Users\gdwas\OneDrive\Área de Trabalho\B2B Supply hub\B2B-Supply-hub\B2B Supply Web\obj\Debug\net10.0\B2B Supply Web.MvcApplicationPartsAssemblyInfo.cs

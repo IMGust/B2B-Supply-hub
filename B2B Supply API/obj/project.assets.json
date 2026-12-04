@@ -4233,23 +4233,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\parti\\.nuget\\packages\\": {},
+    "C:\\Users\\gdwas\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\parti\\source\\repos\\B2B Supply\\B2B Supply API\\B2B Supply API.csproj",
+      "projectUniqueName": "C:\\Users\\gdwas\\OneDrive\\Área de Trabalho\\B2B Supply hub\\B2B-Supply-hub\\B2B Supply API\\B2B Supply API.csproj",
       "projectName": "B2B Supply API",
-      "projectPath": "C:\\Users\\parti\\source\\repos\\B2B Supply\\B2B Supply API\\B2B Supply API.csproj",
-      "packagesPath": "C:\\Users\\parti\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\parti\\source\\repos\\B2B Supply\\B2B Supply API\\obj\\",
+      "projectPath": "C:\\Users\\gdwas\\OneDrive\\Área de Trabalho\\B2B Supply hub\\B2B-Supply-hub\\B2B Supply API\\B2B Supply API.csproj",
+      "packagesPath": "C:\\Users\\gdwas\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\gdwas\\OneDrive\\Área de Trabalho\\B2B Supply hub\\B2B-Supply-hub\\B2B Supply API\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\parti\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\gdwas\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
