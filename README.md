@@ -137,11 +137,9 @@ curl -X GET "http://localhost:5159/api/fornecedores" \
 
 ## Autoria e Histórico de Commits
 
-*(Preencher com os dados reais da dupla antes da entrega do Marco 3)*
-
 | Integrante | Perfil Git | Funcionalidades Implementadas | Commits / Pull Requests |
 | :--- | :--- | :--- | :--- |
-| `<Gustavo Silva de Assis>` | `@<IMGust>` | `<Ex.: Interface, API e ORM>` | `<hash-ou-link-pr>` |
-| `<Leonardo Cerqueira Brasil>` | `@<leonardobrasil-unitins>` | `<Ex.: correção de fluxo de perfis e correção de deveres>` |
+| `Gustavo Silva de Assis` | `IMGust` | `Interface, API e ORM` | `d8b0e5833b37490bfbf47a562b61f74a8f23259f, a44b36c263cbc2726530f91fc86179fd68d2388d, a90eacac54a23af6e8e3ee600d4e91350b37afa3, 26d1fc29e1faf198d298efcc6c339cda42948851` |
+| `Leonardo Cerqueira Brasil` | `leonardobrasil-unitins` | `Correção de fluxo de perfis e correção de deveres` | `a64cdd4e60c3d2425845b5801e8b47f05e28350f, f2d4d0f19241e578ffe37f1fcad7252000f4769d` |
 
-- **Hash do commit final para avaliação**: `<inserir-hash-do-commit-final>`
+- **Hash do commit final para avaliação**: `e58ce09ef552b8cca8b15c252e45412923c9d77d`
