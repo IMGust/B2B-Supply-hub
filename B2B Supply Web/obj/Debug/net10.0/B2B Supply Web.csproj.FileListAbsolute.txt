@@ -96,3 +96,55 @@ C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\ref\B2B 
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\pb160nkpny-{0}-p4zl11htfc-p4zl11htfc.gz
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\t41fcqmg58-{0}-j3ufnrnft7-j3ufnrnft7.gz
 C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\compressed\5ree93v9sv-{0}-j3ufnrnft7-j3ufnrnft7.gz
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\B2B Supply API.deps.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\B2B Supply API.runtimeconfig.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\Microsoft.Build.Locator.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\Microsoft.IO.Redist.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\Newtonsoft.Json.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.Buffers.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.Collections.Immutable.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.CommandLine.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.Memory.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.Numerics.Vectors.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\System.Threading.Tasks.Extensions.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\cs\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\de\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\es\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\fr\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\it\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\ja\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\ko\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\pl\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\pt-BR\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\ru\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\tr\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\zh-Hans\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-net472\zh-Hant\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\Microsoft.Build.Locator.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll.config
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\Newtonsoft.Json.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\System.Collections.Immutable.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\System.CommandLine.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\cs\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\de\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\es\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\fr\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\it\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\ja\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\ko\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\pl\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\pt-BR\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\ru\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\tr\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\zh-Hans\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\BuildHost-netcore\zh-Hant\System.CommandLine.resources.dll
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\B2B Supply API.staticwebassets.endpoints.json
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\bin\Debug\net10.0\B2B Supply API.exe
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\parti\source\repos\B2B Supply\B2B Supply Web\obj\Debug\net10.0\B2B Supp.B609444A.Up2Date

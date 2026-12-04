@@ -1,9 +1,6 @@
 ﻿@model B2B_Supply_Web.Models.HomeIndexVm
-@using Microsoft.AspNetCore.Http
-@inject IHttpContextAccessor HttpContextAccessor
 @{
     ViewData["Title"] = "Catálogo de Suprimentos";
-    var isAuth = !string.IsNullOrEmpty(HttpContextAccessor.HttpContext?.Session.GetString("JwtToken"));
     var categoriasCount = Model.Catalogo.Select(c => c.Categoria).Distinct().Count();
     var municipiosCount = Model.FornecedoresQualificados.Select(f => f.Municipio).Where(m => !string.IsNullOrWhiteSpace(m)).Distinct().Count();
 }
@@ -13,12 +10,6 @@
         <h1 class="page-title">Catálogo Público de Suprimentos</h1>
         <p class="page-subtitle mb-0">Produtos ativos disponibilizados por fornecedores homologados na plataforma.</p>
     </div>
-    @if (!isAuth)
-    {
-        <a asp-action="Login" class="btn btn-primary px-3 fw-semibold">
-            <i class="bi bi-box-arrow-in-right me-1"></i> Acessar Sistema
-        </a>
-    }
 </div>
 
 <div class="row g-3 mb-4">

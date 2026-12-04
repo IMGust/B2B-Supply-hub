@@ -1,37 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\parti\\source\\repos\\B2B Supply\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{BAFC2F12-1EBF-C578-8FA0-DE3722BF06C8}|B2B Supply API\\B2B Supply API.csproj|c:\\users\\parti\\source\\repos\\b2b supply\\b2b supply api\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BAFC2F12-1EBF-C578-8FA0-DE3722BF06C8}|B2B Supply API\\B2B Supply API.csproj|solutionrelative:b2b supply api\\data\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "DbSeeder.cs",
-              "DocumentMoniker": "C:\\Users\\parti\\source\\repos\\B2B Supply\\B2B Supply API\\Data\\DbSeeder.cs",
-              "RelativeDocumentMoniker": "B2B Supply API\\Data\\DbSeeder.cs",
-              "ToolTip": "C:\\Users\\parti\\source\\repos\\B2B Supply\\B2B Supply API\\Data\\DbSeeder.cs",
-              "RelativeToolTip": "B2B Supply API\\Data\\DbSeeder.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAAADQAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-04T02:39:47.013Z",
-              "EditorCaption": ""
-            }
-          ]
-        }
-      ]
+      "DocumentGroups": []
     }
   ]
 }

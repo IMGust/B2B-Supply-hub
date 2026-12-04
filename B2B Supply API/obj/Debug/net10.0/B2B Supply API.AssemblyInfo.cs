@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("B2B Supply API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a44b36c263cbc2726530f91fc86179fd68d2388d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a90eacac54a23af6e8e3ee600d4e91350b37afa3")]
 [assembly: System.Reflection.AssemblyProductAttribute("B2B Supply API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("B2B Supply API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
